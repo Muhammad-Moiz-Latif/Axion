@@ -120,12 +120,12 @@ export const Footer = () => {
           <div className="flex items-center gap-3">
             <span className="h-1.5 w-1.5 bg-red-600 shadow-[0_0_10px_rgba(220,38,38,.7)]" />
 
-            <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-red-500">
+            <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
               AXION / SYSTEM DIRECTORY
             </span>
           </div>
 
-          <span className="hidden font-mono text-[8px] uppercase tracking-[0.2em] text-white/20 sm:block">
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.2em] text-white/50 sm:block">
             PERFORMANCE DIVISION / 2026
           </span>
         </motion.div>
@@ -145,7 +145,7 @@ export const Footer = () => {
           <div className="absolute bottom-5 left-0 flex items-center gap-3">
             <span className="h-px w-8 bg-red-600" />
 
-            <span className="font-mono text-[8px] uppercase tracking-[0.25em] text-white/25">
+            <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
               TRAIN WITH INTENTION
             </span>
           </div>
@@ -176,7 +176,7 @@ export const Footer = () => {
               progress.
             </p>
 
-            <p className="mt-10 font-mono text-[8px] uppercase tracking-[0.2em] text-white/15">
+            <p className="mt-10 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               EST. / AXION PERFORMANCE LAB
             </p>
           </motion.div>
@@ -187,7 +187,7 @@ export const Footer = () => {
             variants={revealVariants}
             className="border-b border-white/[0.07] p-7 lg:border-b-0 lg:border-r lg:p-10"
           >
-            <p className="mb-6 font-mono text-[8px] uppercase tracking-[0.22em] text-red-500">
+            <p className="mb-6 font-mono text-[11px] uppercase tracking-[0.22em] text-red-500">
               NAVIGATION
             </p>
 
@@ -221,7 +221,7 @@ export const Footer = () => {
             variants={revealVariants}
             className="border-b border-white/[0.07] p-7 lg:border-b-0 lg:border-r lg:p-10"
           >
-            <p className="mb-6 font-mono text-[8px] uppercase tracking-[0.22em] text-red-500">
+            <p className="mb-6 font-mono text-[11px] uppercase tracking-[0.22em] text-red-500">
               CONNECT
             </p>
 
@@ -247,7 +247,7 @@ export const Footer = () => {
             variants={revealVariants}
             className="p-7 lg:p-10"
           >
-            <p className="mb-6 font-mono text-[8px] uppercase tracking-[0.22em] text-red-500">
+            <p className="mb-6 font-mono text-[11px] uppercase tracking-[0.22em] text-red-500">
               CONTACT
             </p>
 
@@ -262,7 +262,7 @@ export const Footer = () => {
 
             <Link
               href="/contact"
-              className="group mt-7 inline-flex items-center gap-4 border-b border-white/15 pb-2 text-[10px] uppercase tracking-[0.15em] text-white/60 transition-colors hover:border-red-600 hover:text-white"
+              className="group mt-7 inline-flex items-center gap-4 border-b border-white/15 pb-2 text-[12px] uppercase tracking-[0.15em] text-white/60 transition-colors hover:border-red-600 hover:text-white"
             >
               Contact Support
 
@@ -282,7 +282,7 @@ export const Footer = () => {
           className="grid gap-8 border-b border-white/[0.07] py-10 md:grid-cols-[1fr_auto]"
         >
           <div>
-            <p className="font-mono text-[8px] uppercase tracking-[0.22em] text-red-500">
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-red-500">
               AXION / SIGNAL
             </p>
 
@@ -295,7 +295,7 @@ export const Footer = () => {
             <input
               type="email"
               placeholder="YOUR EMAIL"
-              className="h-10 w-full border-b border-white/15 bg-transparent px-1 text-[10px] uppercase tracking-[0.12em] text-white outline-none transition-colors placeholder:text-white/20 focus:border-red-600 sm:w-64"
+              className="h-10 w-full border-b border-white/15 bg-transparent px-1 text-[12px] uppercase tracking-[0.12em] text-white outline-none transition-colors placeholder:text-white/20 focus:border-red-600 sm:w-64"
             />
 
             <motion.button
@@ -305,7 +305,7 @@ export const Footer = () => {
               whileTap={{
                 scale: 0.97,
               }}
-              className="h-10 bg-white px-6 text-[10px] font-semibold uppercase tracking-[0.12em] text-black transition-colors"
+              className="h-10 bg-white px-6 text-[12px] font-semibold uppercase tracking-[0.12em] text-black transition-colors"
             >
               Subscribe
             </motion.button>
@@ -318,7 +318,7 @@ export const Footer = () => {
 
         <motion.div
           variants={revealVariants}
-          className="flex flex-col gap-5 py-7 text-[8px] uppercase tracking-[0.18em] text-white/15 sm:flex-row sm:items-center sm:justify-between"
+          className="flex flex-col gap-5 py-7 text-[11px] uppercase tracking-[0.18em] text-white/50 sm:flex-row sm:items-center sm:justify-between"
         >
           <span>
             © 2026 AXION. ALL RIGHTS RESERVED.

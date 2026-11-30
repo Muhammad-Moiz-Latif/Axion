@@ -30,7 +30,7 @@ export default function RootLayout({
           PAGE CONTENT
       ===================================================== */}
 
-      <main className="relative z-[1] w-full">
+      <main id="main" className="relative z-[1] w-full">
         {children}
       </main>
 

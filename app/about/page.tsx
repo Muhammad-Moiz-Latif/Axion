@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-[#030303] text-white">
+    <main id="main" className="min-h-screen bg-[#030303] text-white">
       <NavBar />
 
       <AboutHero />

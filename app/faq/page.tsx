@@ -70,7 +70,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.7,
+      duration: 0.5,
       ease: [0.16, 1, 0.3, 1],
     },
   },
@@ -100,7 +100,7 @@ const statusVariants: Variants = {
     opacity: 1,
     x: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.5,
       ease: [0.16, 1, 0.3, 1],
     },
   },
@@ -115,7 +115,7 @@ export default function FAQPage() {
   })
 
   return (
-    <main className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
+    <main id="main" className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
       <NavBar />
 
       <motion.section
@@ -193,12 +193,12 @@ export default function FAQPage() {
             <div className="flex items-center gap-3">
               <span className="h-1.5 w-1.5 bg-red-600 shadow-[0_0_10px_rgba(220,38,38,.7)]" />
 
-              <span className="font-mono text-[8px] uppercase tracking-[0.3em] text-red-500">
+              <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-red-500">
                 AXION / KNOWLEDGE BASE
               </span>
             </div>
 
-            <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-white/25 sm:block">
+            <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-white/50 sm:block">
               FREQUENTLY ASKED / 001
             </span>
           </motion.div>
@@ -212,7 +212,7 @@ export default function FAQPage() {
               >
                 <span className="h-px w-10 bg-red-500" />
 
-                <span className="font-mono text-[8px] uppercase tracking-[0.32em] text-white/30">
+                <span className="font-mono text-[11px] uppercase tracking-[0.32em] text-white/50">
                   System Reference
                 </span>
               </motion.div>
@@ -252,17 +252,17 @@ export default function FAQPage() {
             >
               <div className="w-[220px] border-l border-white/[0.08] pl-6">
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                     Knowledge
                   </span>
 
-                  <span className="font-mono text-[8px] text-red-500">
+                  <span className="font-mono text-[11px] text-red-500">
                     07
                   </span>
                 </div>
 
                 <div className="mt-7">
-                  <p className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                     Protocol
                   </p>
 
@@ -277,7 +277,7 @@ export default function FAQPage() {
                     whileInView={{ width: "82%" }}
                     viewport={{ once: true }}
                     transition={{
-                      duration: 1.2,
+                      duration: 0.5,
                       delay: 0.4,
                       ease: [0.16, 1, 0.3, 1],
                     }}
@@ -286,11 +286,11 @@ export default function FAQPage() {
                 </div>
 
                 <div className="mt-4 flex items-center justify-between">
-                  <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/25">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                     Database
                   </span>
 
-                  <span className="flex items-center gap-2 font-mono text-[7px] uppercase tracking-[0.2em] text-white/25">
+                  <span className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                     <span className="h-1 w-1 rounded-full bg-red-500" />
                     Online
                   </span>
@@ -308,18 +308,18 @@ export default function FAQPage() {
             >
               <div className="flex items-center justify-between border-b border-white/[0.07] px-5 py-5 md:px-8">
                 <div className="flex items-center gap-4">
-                  <span className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     FAQ / 001
                   </span>
 
                   <span className="h-px w-8 bg-white/10" />
 
-                  <span className="hidden font-mono text-[8px] uppercase tracking-[0.2em] text-white/25 sm:block">
+                  <span className="hidden font-mono text-[11px] uppercase tracking-[0.2em] text-white/50 sm:block">
                     Reference Library
                   </span>
                 </div>
 
-                <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/10">
+                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                   {faqItems.length.toString().padStart(2, "0")} ENTRIES
                 </span>
               </div>
@@ -352,7 +352,7 @@ export default function FAQPage() {
                             className="
                               pt-1
                               font-mono
-                              text-[8px]
+                              text-[11px]
                               tracking-[0.2em]
                               text-white/25
                               transition-colors
@@ -443,7 +443,7 @@ export default function FAQPage() {
             >
               <div className="sticky top-28">
                 <div className="border-b border-white/[0.07] p-7">
-                  <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     INDEX
                   </p>
 
@@ -453,13 +453,13 @@ export default function FAQPage() {
                         key={item.question}
                         className="flex items-center gap-3"
                       >
-                        <span className="font-mono text-[7px] text-white/25">
+                        <span className="font-mono text-[11px] text-white/50">
                           {String(index + 1).padStart(2, "0")}
                         </span>
 
                         <span className="h-px w-3 bg-white/[0.08]" />
 
-                        <span className="truncate text-[8px] uppercase tracking-[0.1em] text-white/25">
+                        <span className="truncate text-[11px] uppercase tracking-[0.1em] text-white/50">
                           {item.question}
                         </span>
                       </div>
@@ -468,7 +468,7 @@ export default function FAQPage() {
                 </div>
 
                 <div className="p-7">
-                  <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     NEED MORE
                   </p>
 
@@ -487,7 +487,7 @@ export default function FAQPage() {
                       border-b
                       border-white/10
                       pb-2
-                      text-[9px]
+                      text-[11px]
                       uppercase
                       tracking-[0.15em]
                       text-white/50
@@ -528,14 +528,14 @@ export default function FAQPage() {
                     whileInView={{ y: "200%" }}
                     viewport={{ once: true }}
                     transition={{
-                      duration: 1.8,
+                      duration: 0.5,
                       delay: 0.8,
                       ease: "linear",
                     }}
                     className="absolute left-0 h-px w-full bg-gradient-to-r from-transparent via-red-500/70 to-transparent"
                   />
 
-                  <span className="absolute bottom-3 left-3 font-mono text-[6px] uppercase tracking-[0.2em] text-white/25">
+                  <span className="absolute bottom-3 left-3 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                     AXION / DATA NODE
                   </span>
                 </div>
@@ -551,19 +551,19 @@ export default function FAQPage() {
             <div className="flex items-center gap-3">
               <span className="h-1 w-1 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,.7)]" />
 
-              <span className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+              <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                 KNOWLEDGE SYSTEM ACTIVE
               </span>
             </div>
 
             <div className="flex items-center gap-5">
-              <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/10">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 {faqItems.length.toString().padStart(2, "0")} RESPONSES
               </span>
 
               <span className="hidden h-px w-8 bg-white/10 sm:block" />
 
-              <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-red-500/50">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500/50">
                 AXION / 2026
               </span>
             </div>

@@ -18,7 +18,7 @@ const blockVariants: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.5,
       ease: "easeOut",
       delay: 0.1, // Small delay for each block
     },

@@ -31,7 +31,7 @@ const reveal: Variants = {
         opacity: 1,
         y: 0,
         transition: {
-            duration: 0.8,
+            duration: 0.5,
             ease: [0.16, 1, 0.3, 1],
         },
     },
@@ -143,7 +143,7 @@ export default function FitnessChallengesPage() {
     });
 
     return (
-        <main
+        <main id="main"
             className={`${arimo.className} relative min-h-screen overflow-hidden bg-black text-white`}
         >
             {/* =========================================================
@@ -190,8 +190,6 @@ export default function FitnessChallengesPage() {
             ========================================================= */}
 
             <section className="relative mt-20 min-h-[92vh] border-b border-white/[0.08]">
-                <div className="absolute left-6 top-8 h-14 w-14 border-l border-t border-white/20 md:left-10" />
-                <div className="absolute right-6 top-8 h-14 w-14 border-r border-t border-white/20 md:right-10" />
 
                 <div className="mx-auto flex min-h-[92vh] max-w-[1500px] flex-col px-6 pb-14 pt-28 md:px-10 lg:px-16">
                     <motion.div
@@ -201,28 +199,28 @@ export default function FitnessChallengesPage() {
                         className="grid grid-cols-2 gap-8 border-b border-white/[0.08] pb-5 md:grid-cols-4"
                     >
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 AXION / CHALLENGES
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-zinc-300/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.2em] text-zinc-300/70">
                                 Performance Events Division
                             </p>
                         </motion.div>
 
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 MODULE
                             </p>
-                            <p className="mt-2 font-mono text-[10px] text-zinc-300/70">
+                            <p className="mt-2 font-mono text-[12px] text-zinc-300/70">
                                 04 / 04
                             </p>
                         </motion.div>
 
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 PROTOCOL
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-zinc-300/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.2em] text-zinc-300/70">
                                 Competition
                             </p>
                         </motion.div>
@@ -232,7 +230,7 @@ export default function FitnessChallengesPage() {
                             className="flex items-center gap-2 md:justify-end"
                         >
                             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-red-500" />
-                            <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-red-400">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-red-400">
                                 Arena / live
                             </span>
                         </motion.div>
@@ -248,15 +246,15 @@ export default function FitnessChallengesPage() {
                                 <motion.div
                                     initial={{ width: 0, opacity: 0 }}
                                     animate={{ width: 90, opacity: 1 }}
-                                    transition={{ duration: 0.9, delay: 0.2 }}
+                                    transition={{ duration: 0.5, delay: 0.2 }}
                                     className="mb-7 h-px bg-red-500"
                                 />
 
                                 <motion.p
                                     initial={{ opacity: 0, y: 12 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.7 }}
-                                    className="mb-5 text-[10px] uppercase tracking-[0.38em] text-red-400"
+                                    transition={{ duration: 0.5 }}
+                                    className="mb-5 text-[12px] uppercase tracking-[0.38em] text-red-400"
                                 >
                                     PERFORMANCE / COMPETITION / MOMENTUM
                                 </motion.p>
@@ -265,7 +263,7 @@ export default function FitnessChallengesPage() {
                                     initial={{ opacity: 0, y: 30 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{
-                                        duration: 1,
+                                        duration: 0.5,
                                         delay: 0.1,
                                         ease: [0.16, 1, 0.3, 1],
                                     }}
@@ -273,7 +271,7 @@ export default function FitnessChallengesPage() {
                                 >
                                     Give yourself
                                     <br />
-                                    <span className="text-zinc-600/80">
+                                    <span className="text-zinc-500">
                                         something to beat.
                                     </span>
                                 </motion.h1>
@@ -281,7 +279,7 @@ export default function FitnessChallengesPage() {
                                 <motion.div
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.8, delay: 0.35 }}
+                                    transition={{ duration: 0.5, delay: 0.35 }}
                                     className="mt-10 flex max-w-2xl items-start gap-5"
                                 >
                                     <div className="mt-1 h-10 w-px bg-red-500/70" />
@@ -299,7 +297,7 @@ export default function FitnessChallengesPage() {
                                 initial={{ opacity: 0, x: 30 }}
                                 animate={{ opacity: 1, x: 0 }}
                                 transition={{
-                                    duration: 0.9,
+                                    duration: 0.5,
                                     delay: 0.5,
                                     ease: [0.16, 1, 0.3, 1],
                                 }}
@@ -309,17 +307,17 @@ export default function FitnessChallengesPage() {
                                 <div className="absolute bottom-0 right-0 h-8 w-8 border-b border-r border-white/20" />
 
                                 <div className="mb-7 flex items-center justify-between border-b border-white/[0.08] pb-4">
-                                    <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         ACTIVE MISSION
                                     </span>
 
-                                    <span className="flex items-center gap-2 font-mono text-[9px] text-red-400">
+                                    <span className="flex items-center gap-2 font-mono text-[11px] text-red-400">
                                         <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
                                         LIVE
                                     </span>
                                 </div>
 
-                                <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                                <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                     CHALLENGE / 018
                                 </p>
 
@@ -333,7 +331,7 @@ export default function FitnessChallengesPage() {
 
                                 <div className="mt-8">
                                     <div className="flex items-end justify-between">
-                                        <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-zinc-600">
+                                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                             YOUR PROGRESS
                                         </span>
 
@@ -347,7 +345,7 @@ export default function FitnessChallengesPage() {
                                             initial={{ width: 0 }}
                                             animate={{ width: "70%" }}
                                             transition={{
-                                                duration: 1.4,
+                                                duration: 0.5,
                                                 delay: 1,
                                             }}
                                             className="h-full bg-red-500"
@@ -357,7 +355,7 @@ export default function FitnessChallengesPage() {
 
                                 <div className="mt-8 grid grid-cols-2 border-t border-white/[0.08] pt-4">
                                     <div>
-                                        <p className="text-[8px] uppercase tracking-[0.2em] text-zinc-600">
+                                        <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                             DAYS LEFT
                                         </p>
                                         <p className="mt-2 font-mono text-sm text-zinc-300">
@@ -366,7 +364,7 @@ export default function FitnessChallengesPage() {
                                     </div>
 
                                     <div className="text-right">
-                                        <p className="text-[8px] uppercase tracking-[0.2em] text-zinc-600">
+                                        <p className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                             CURRENT RANK
                                         </p>
                                         <p className="mt-2 font-mono text-sm text-red-400">
@@ -380,28 +378,28 @@ export default function FitnessChallengesPage() {
 
                     <div className="grid border-t border-white/[0.08] pt-5 md:grid-cols-3">
                         <div>
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 OBJECTIVE
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/70">
                                 Create pressure / create momentum
                             </p>
                         </div>
 
                         <div className="mt-5 md:mt-0">
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 ENGINE
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/70">
                                 Community + competition
                             </p>
                         </div>
 
                         <div className="mt-5 md:mt-0 md:text-right">
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 OUTPUT
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/70">
                                 Consistency / records / momentum
                             </p>
                         </div>
@@ -419,7 +417,7 @@ export default function FitnessChallengesPage() {
                         <div>
                             <div className="flex items-center gap-3">
                                 <span className="h-px w-8 bg-red-500" />
-                                <span className="text-[9px] uppercase tracking-[0.3em] text-zinc-500">
+                                <span className="text-[11px] uppercase tracking-[0.3em] text-zinc-400">
                                     WHY CHALLENGES
                                 </span>
                             </div>
@@ -427,7 +425,7 @@ export default function FitnessChallengesPage() {
                             <h2 className="mt-8 max-w-md text-4xl font-semibold leading-[0.95] tracking-[-0.04em] md:text-6xl">
                                 Motivation
                                 <br />
-                                <span className="text-zinc-600/80">
+                                <span className="text-zinc-500">
                                     needs a target.
                                 </span>
                             </h2>
@@ -448,7 +446,7 @@ export default function FitnessChallengesPage() {
                                 </span>
                             </p>
 
-                            <div className="mt-10 flex items-center gap-3 font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <div className="mt-10 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 <Radio className="h-3 w-3 text-red-500" />
                                 Competitive signal detected
                             </div>
@@ -476,7 +474,7 @@ export default function FitnessChallengesPage() {
                             className="mb-14 flex items-end justify-between border-b border-white/[0.08] pb-6"
                         >
                             <div>
-                                <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                                <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                     AXION / COMPETITION PROTOCOL
                                 </p>
 
@@ -485,7 +483,7 @@ export default function FitnessChallengesPage() {
                                 </h2>
                             </div>
 
-                            <span className="hidden font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80 md:block">
+                            <span className="hidden font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400 md:block">
                                 03 STAGES / 01 MISSION
                             </span>
                         </motion.div>
@@ -521,12 +519,12 @@ export default function FitnessChallengesPage() {
                                                         <Icon className="h-4 w-4 text-zinc-400/70 transition-colors group-hover:text-red-400" />
                                                     </div>
 
-                                                    <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-700">
+                                                    <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                         0{index + 1}
                                                     </span>
                                                 </div>
 
-                                                <p className="mt-10 text-[9px] uppercase tracking-[0.28em] text-red-400">
+                                                <p className="mt-10 text-[11px] uppercase tracking-[0.28em] text-red-400">
                                                     {stage.label}
                                                 </p>
 
@@ -562,7 +560,7 @@ export default function FitnessChallengesPage() {
                         animate={arenaInView ? "visible" : "hidden"}
                     >
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                            <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                 AXION / PERFORMANCE ARENA
                             </p>
 
@@ -570,7 +568,7 @@ export default function FitnessChallengesPage() {
                                 <h2 className="max-w-3xl text-4xl font-semibold leading-[0.95] tracking-[-0.045em] md:text-7xl">
                                     Your work has
                                     <br />
-                                    <span className="text-zinc-600/80">
+                                    <span className="text-zinc-500">
                                         a position.
                                     </span>
                                 </h2>
@@ -591,14 +589,14 @@ export default function FitnessChallengesPage() {
                             <div className="bg-[#050505] p-6 md:p-10">
                                 <div className="flex items-center justify-between border-b border-white/[0.08] pb-5">
                                     <div className="flex items-center gap-3">
-                                        <Medal className="h-4 w-4 text-zinc-600" />
+                                        <Medal className="h-4 w-4 text-zinc-500" />
 
-                                        <span className="text-[9px] uppercase tracking-[0.28em] text-zinc-400/70">
+                                        <span className="text-[11px] uppercase tracking-[0.28em] text-zinc-400/70">
                                             LIVE LEADERBOARD
                                         </span>
                                     </div>
 
-                                    <span className="font-mono text-[9px] text-red-400">
+                                    <span className="font-mono text-[11px] text-red-400">
                                         2,481 ATHLETES
                                     </span>
                                 </div>
@@ -620,9 +618,9 @@ export default function FitnessChallengesPage() {
                                                 }`}
                                         >
                                             <span
-                                                className={`font-mono text-[10px] ${athlete.name === "YOU"
+                                                className={`font-mono text-[12px] ${athlete.name === "YOU"
                                                     ? "text-red-400"
-                                                    : "text-zinc-700"
+                                                    : "text-zinc-500"
                                                     }`}
                                             >
                                                 {athlete.rank}
@@ -647,7 +645,7 @@ export default function FitnessChallengesPage() {
                                                 {athlete.score}
                                             </span>
 
-                                            <span className="text-right font-mono text-[9px] text-red-400">
+                                            <span className="text-right font-mono text-[11px] text-red-400">
                                                 {athlete.change}
                                             </span>
                                         </motion.div>
@@ -680,7 +678,7 @@ export default function FitnessChallengesPage() {
                                 <div className="relative z-10 flex h-full min-h-[420px] flex-col justify-between">
                                     <div className="flex items-start justify-between">
                                         <div>
-                                            <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                                            <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 CURRENT MISSION
                                             </p>
 
@@ -690,11 +688,11 @@ export default function FitnessChallengesPage() {
                                         </div>
 
                                         <div className="text-right">
-                                            <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                                            <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 STATUS
                                             </p>
 
-                                            <p className="mt-2 flex items-center gap-2 font-mono text-[9px] text-red-400">
+                                            <p className="mt-2 flex items-center gap-2 font-mono text-[11px] text-red-400">
                                                 <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
                                                 ACTIVE
                                             </p>
@@ -708,7 +706,7 @@ export default function FitnessChallengesPage() {
                                             <p className="font-mono text-3xl text-zinc-200">
                                                 70%
                                             </p>
-                                            <p className="mt-1 text-[8px] uppercase tracking-[0.25em] text-zinc-600">
+                                            <p className="mt-1 text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 COMPLETE
                                             </p>
                                         </div>
@@ -728,7 +726,7 @@ export default function FitnessChallengesPage() {
 
                                     <div className="grid grid-cols-3 gap-4">
                                         <div>
-                                            <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-zinc-600">
+                                            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                                 SESSIONS
                                             </p>
                                             <p className="mt-2 font-mono text-sm text-zinc-300">
@@ -737,7 +735,7 @@ export default function FitnessChallengesPage() {
                                         </div>
 
                                         <div>
-                                            <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-zinc-600">
+                                            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                                 RANK
                                             </p>
                                             <p className="mt-2 font-mono text-sm text-red-400">
@@ -746,7 +744,7 @@ export default function FitnessChallengesPage() {
                                         </div>
 
                                         <div className="text-right">
-                                            <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-zinc-600">
+                                            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                                 DAYS
                                             </p>
                                             <p className="mt-2 font-mono text-sm text-zinc-300">
@@ -771,9 +769,9 @@ export default function FitnessChallengesPage() {
                                         key={stat.label}
                                         className="bg-[#050505] p-6"
                                     >
-                                        <Icon className="h-4 w-4 text-zinc-600" />
+                                        <Icon className="h-4 w-4 text-zinc-500" />
 
-                                        <p className="mt-7 text-[8px] uppercase tracking-[0.25em] text-zinc-600">
+                                        <p className="mt-7 text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                             {stat.label}
                                         </p>
 
@@ -798,14 +796,14 @@ export default function FitnessChallengesPage() {
                 </div>
 
                 <div className="relative mx-auto max-w-[1500px] px-6 py-36 text-center md:px-10 lg:px-16">
-                    <p className="text-[9px] uppercase tracking-[0.4em] text-red-400">
+                    <p className="text-[11px] uppercase tracking-[0.4em] text-red-400">
                         AXION / PERFORMANCE EVENTS
                     </p>
 
                     <h2 className="mx-auto mt-8 max-w-5xl text-[clamp(3rem,7vw,7.5rem)] font-semibold leading-[0.88] tracking-[-0.065em]">
                         Stop waiting
                         <br />
-                        <span className="text-zinc-600/80">
+                        <span className="text-zinc-500">
                             for motivation.
                         </span>
                     </h2>
@@ -817,7 +815,7 @@ export default function FitnessChallengesPage() {
                     <div className="mx-auto mt-12 flex max-w-md items-center justify-center gap-4">
                         <div className="h-px flex-1 bg-white/[0.08]" />
 
-                        <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                             READY / 04
                         </span>
 

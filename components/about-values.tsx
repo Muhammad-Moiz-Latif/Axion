@@ -52,7 +52,7 @@ const reveal: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.5,
       ease: [0.16, 1, 0.3, 1],
     },
   },
@@ -96,7 +96,7 @@ export default function AboutValues() {
           <div className="flex items-center gap-3">
             <span className="size-1.5 bg-red-600" />
 
-            <span className="font-mono text-[8px] uppercase tracking-[0.28em] text-red-500">
+            <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-red-500">
               AXION / PRINCIPLES
             </span>
           </div>
@@ -162,7 +162,7 @@ export default function AboutValues() {
               {/* Code */}
 
               <div className="mt-3 md:mt-0">
-                <span className="font-mono text-[8px] uppercase tracking-[0.25em] text-white/20">
+                <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                   {value.code}
                 </span>
               </div>
@@ -184,7 +184,7 @@ export default function AboutValues() {
               <div className="mt-5 flex items-center gap-2 md:mt-0">
                 <span className="size-1 rounded-full bg-red-500 opacity-40 transition-opacity duration-300 group-hover:opacity-100" />
 
-                <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/15">
+                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                   CORE
                 </span>
               </div>
@@ -208,7 +208,7 @@ export default function AboutValues() {
             <span className="text-red-600"> work.</span>
           </p>
 
-          <div className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/15">
+          <div className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
             AXION / CORE PHILOSOPHY
           </div>
         </motion.div>

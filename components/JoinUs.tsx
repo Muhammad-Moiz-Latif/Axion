@@ -38,7 +38,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.75,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -128,12 +128,12 @@ export default function JoinUs() {
           <div className="flex items-center gap-3">
             <span className="h-1.5 w-1.5 rounded-full bg-red-600 shadow-[0_0_12px_rgba(220,38,38,.8)]" />
 
-            <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-red-500">
+            <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
               AXION / ACCESS PROTOCOL
             </span>
           </div>
 
-          <span className="hidden font-mono text-[9px] uppercase tracking-[0.2em] text-white/20 sm:block">
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.2em] text-white/50 sm:block">
             FINAL STEP / 001
           </span>
         </motion.div>
@@ -146,7 +146,7 @@ export default function JoinUs() {
           <div>
             <motion.p
               variants={revealVariants}
-              className="mb-5 text-[10px] uppercase tracking-[0.3em] text-white/30"
+              className="mb-5 text-[12px] uppercase tracking-[0.3em] text-white/50"
             >
               Your next phase starts here.
             </motion.p>
@@ -199,11 +199,11 @@ export default function JoinUs() {
               </div>
 
               <div>
-                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/60">
+                <p className="font-mono text-[12px] uppercase tracking-[0.18em] text-white/60">
                   1,025+ ACTIVE MEMBERS
                 </p>
 
-                <p className="mt-1 text-[9px] uppercase tracking-[0.14em] text-white/20">
+                <p className="mt-1 text-[11px] uppercase tracking-[0.14em] text-white/50">
                   Training with intention
                 </p>
               </div>
@@ -219,11 +219,11 @@ export default function JoinUs() {
             {/* Header */}
 
             <div className="flex items-center justify-between border-b border-white/[0.07] px-6 py-4">
-              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/30">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 MEMBERSHIP
               </span>
 
-              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-red-500">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
                 OPEN
               </span>
             </div>
@@ -236,7 +236,7 @@ export default function JoinUs() {
               </span>
 
               <div className="relative">
-                <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-red-500">
+                <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-red-500">
                   ACCESS REQUEST
                 </p>
 
@@ -263,11 +263,11 @@ export default function JoinUs() {
                     key={item}
                     className="flex items-center justify-between"
                   >
-                    <span className="text-[10px] uppercase tracking-[0.12em] text-white/35">
+                    <span className="text-[12px] uppercase tracking-[0.12em] text-white/50">
                       {item}
                     </span>
 
-                    <span className="font-mono text-[8px] text-red-500">
+                    <span className="font-mono text-[11px] text-red-500">
                       0{index + 1}
                     </span>
                   </div>
@@ -294,7 +294,7 @@ export default function JoinUs() {
                     className="absolute inset-0 bg-white"
                   />
 
-                  <span className="relative z-10 text-[10px] font-semibold  uppercase tracking-[0.15em] transition-colors">
+                  <span className="relative z-10 text-[12px] font-semibold  uppercase tracking-[0.15em] transition-colors">
                     Become an Axion Member
                   </span>
 
@@ -310,7 +310,7 @@ export default function JoinUs() {
                 </motion.div>
               </Link>
 
-              <p className="mt-4 text-center font-mono text-[8px] uppercase tracking-[0.18em] text-white/25">
+              <p className="mt-4 text-center font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                 No hidden charges / No unnecessary tiers
               </p>
             </div>
@@ -322,7 +322,7 @@ export default function JoinUs() {
               whileInView={{ x: "100%" }}
               viewport={{ once: true }}
               transition={{
-                duration: 1.8,
+                duration: 0.5,
                 delay: 0.8,
                 ease: "linear",
               }}
@@ -337,14 +337,14 @@ export default function JoinUs() {
           variants={revealVariants}
           className="mt-16 flex flex-col gap-4 border-t border-white/[0.07] pt-5 sm:flex-row sm:items-center sm:justify-between"
         >
-          <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-white/25">
+          <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-white/50">
             AXION PERFORMANCE SYSTEM
           </span>
 
           <div className="flex items-center gap-3">
             <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
 
-            <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-white/25">
+            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-white/50">
               READY FOR INPUT
             </span>
           </div>

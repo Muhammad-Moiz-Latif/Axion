@@ -1,6 +1,7 @@
 "use client"
 
 import { Arimo } from "next/font/google"
+import { useDemoSubmit } from "@/components/ui/use-demo-submit"
 import Image from "next/image"
 import Link from "next/link"
 import { m as motion } from "framer-motion"
@@ -50,8 +51,9 @@ const fadeUp: Variants = {
 }
 
 export default function Login() {
+  const { onSubmit, notice, status } = useDemoSubmit("Demo only: no account system is connected.")
     return (
-        <main
+        <main id="main"
             className={`relative min-h-screen overflow-hidden bg-black text-white ${arimo.className}`}
         >
             {/* =========================================================
@@ -130,7 +132,7 @@ export default function Login() {
                         >
                             <span className="h-px w-10 bg-[#DC2626]" />
 
-                            <span className="text-[10px] uppercase tracking-[0.3em] text-zinc-400">
+                            <span className="text-[12px] uppercase tracking-[0.3em] text-zinc-400">
                                 Performance intelligence
                             </span>
                         </motion.div>
@@ -158,7 +160,7 @@ export default function Login() {
                             className="mt-10 flex items-center gap-8"
                         >
                             <div>
-                                <div className="mb-1 text-[9px] uppercase tracking-[0.2em] text-zinc-600">
+                                <div className="mb-1 text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                     System
                                 </div>
 
@@ -171,7 +173,7 @@ export default function Login() {
                             <div className="h-8 w-px bg-zinc-800" />
 
                             <div>
-                                <div className="mb-1 text-[9px] uppercase tracking-[0.2em] text-zinc-600">
+                                <div className="mb-1 text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                     Tracking
                                 </div>
 
@@ -196,7 +198,7 @@ export default function Login() {
                             {/* heading */}
                             <div className="mb-9">
                                 <div className="mb-4 flex items-center gap-2">
-                                    <span className="text-[10px] font-medium uppercase tracking-[0.25em] text-[#DC2626]">
+                                    <span className="text-[12px] font-medium uppercase tracking-[0.25em] text-[#DC2626]">
                                         Member access
                                     </span>
 
@@ -213,20 +215,20 @@ export default function Login() {
                             </div>
 
                             {/* form */}
-                            <form className="space-y-5">
+                            <form noValidate={false} onSubmit={onSubmit} className="space-y-5">
 
                                 <motion.div variants={fadeUp}>
                                     <label
                                         htmlFor="email"
-                                        className="mb-2 block text-[10px] uppercase tracking-[0.18em] text-zinc-500"
+                                        className="mb-2 block text-[12px] uppercase tracking-[0.18em] text-zinc-400"
                                     >
                                         Email or username
                                     </label>
 
                                     <div className="relative">
-                                        <Mail className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-600" />
+                                        <Mail className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                        <Input
+                                        <Input required
                                             id="email"
                                             type="text"
                                             placeholder="you@example.com"
@@ -240,23 +242,23 @@ export default function Login() {
                                     <div className="mb-2 flex items-center justify-between">
                                         <label
                                             htmlFor="password"
-                                            className="block text-[10px] uppercase tracking-[0.18em] text-zinc-500"
+                                            className="block text-[12px] uppercase tracking-[0.18em] text-zinc-400"
                                         >
                                             Password
                                         </label>
 
                                         <Link
                                             href="/forgot-password"
-                                            className="text-[11px] text-zinc-600 transition-colors hover:text-[#DC2626]"
+                                            className="text-[11px] text-zinc-500 transition-colors hover:text-[#DC2626]"
                                         >
                                             Forgot password?
                                         </Link>
                                     </div>
 
                                     <div className="relative">
-                                        <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-600" />
+                                        <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                        <Input
+                                        <Input required
                                             id="password"
                                             type="password"
                                             placeholder="Enter your password"
@@ -272,6 +274,7 @@ export default function Login() {
                                 >
                                     <Button
                                         type="submit"
+  disabled={status === "sending"}
                                         className="group h-12 w-full justify-between px-5"
                                     >
                                         <span>Enter AXION</span>
@@ -279,13 +282,14 @@ export default function Login() {
                                         <ArrowRight className="size-4 transition-transform duration-200 group-hover:translate-x-1" />
                                     </Button>
                                 </motion.div>
-                            </form>
+                            {notice}
+</form>
 
                             {/* divider */}
                             <div className="my-7 flex items-center gap-4">
                                 <div className="h-px flex-1 bg-zinc-900" />
 
-                                <span className="text-[9px] uppercase tracking-[0.2em] text-zinc-700">
+                                <span className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                     or
                                 </span>
 
@@ -312,7 +316,7 @@ export default function Login() {
                                 variants={fadeUp}
                                 className="mt-8 text-center"
                             >
-                                <p className="text-xs text-zinc-600">
+                                <p className="text-xs text-zinc-500">
                                     New to AXION?
                                     <Link
                                         href="/signup"
@@ -326,7 +330,7 @@ export default function Login() {
                             {/* security */}
                             <motion.div
                                 variants={fadeUp}
-                                className="mt-12 flex items-center justify-center gap-2 text-[9px] uppercase tracking-[0.18em] text-zinc-700"
+                                className="mt-12 flex items-center justify-center gap-2 text-[11px] uppercase tracking-[0.18em] text-zinc-400"
                             >
                                 <ShieldCheck className="size-3.5" />
                                 Secure member authentication
@@ -341,7 +345,7 @@ export default function Login() {
           BOTTOM EDGE MARK
       ========================================================= */}
 
-            <div className="pointer-events-none absolute bottom-5 left-13 z-20 hidden items-center gap-3 text-[8px] uppercase tracking-[0.25em] text-zinc-700 lg:flex">
+            <div className="pointer-events-none absolute bottom-5 left-13 z-20 hidden items-center gap-3 text-[11px] uppercase tracking-[0.25em] text-zinc-400 lg:flex">
                 <span>AXN / 001</span>
                 <span className="h-px w-8 bg-zinc-800" />
                 <span>Performance division</span>

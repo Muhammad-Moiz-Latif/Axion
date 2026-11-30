@@ -25,7 +25,7 @@ const reveal: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.75,
+      duration: 0.5,
       ease: [0.16, 1, 0.3, 1],
     },
   },
@@ -69,12 +69,12 @@ export default function AboutStory() {
           <div className="flex items-center gap-3">
             <span className="size-1.5 bg-red-600" />
 
-            <span className="font-mono text-[8px] uppercase tracking-[0.28em] text-red-500">
+            <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-red-500">
               AXION / ORIGIN
             </span>
           </div>
 
-          <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-white/15 sm:block">
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-white/50 sm:block">
             FILE / 002
           </span>
         </motion.div>
@@ -131,16 +131,16 @@ export default function AboutStory() {
               {/* Subject label */}
 
               <div className="absolute bottom-5 left-5">
-                <p className="font-mono text-[7px] uppercase tracking-[0.28em] text-white/25">
+                <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-white/50">
                   SUBJECT
                 </p>
 
-                <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.18em] text-white/60">
+                <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.18em] text-white/60">
                   HUMAN / 001
                 </p>
               </div>
 
-              <div className="absolute right-5 top-5 font-mono text-[7px] uppercase tracking-[0.2em] text-red-500">
+              <div className="absolute right-5 top-5 font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
                 ANALYSIS ACTIVE
               </div>
             </div>
@@ -153,7 +153,7 @@ export default function AboutStory() {
           <div>
             <motion.p
               variants={reveal}
-              className="font-mono text-[8px] uppercase tracking-[0.3em] text-red-500"
+              className="font-mono text-[11px] uppercase tracking-[0.3em] text-red-500"
             >
               Why Axion exists
             </motion.p>
@@ -205,31 +205,31 @@ export default function AboutStory() {
               className="mt-12 grid grid-cols-3 border-y border-white/[0.08]"
             >
               <div className="border-r border-white/[0.08] py-5 pr-4">
-                <p className="font-mono text-[7px] uppercase tracking-[0.2em] text-red-500">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
                   01
                 </p>
 
-                <p className="mt-2 text-[9px] uppercase tracking-[0.1em] text-white/40">
+                <p className="mt-2 text-[11px] uppercase tracking-[0.1em] text-white/55">
                   Measure
                 </p>
               </div>
 
               <div className="border-r border-white/[0.08] px-4 py-5">
-                <p className="font-mono text-[7px] uppercase tracking-[0.2em] text-red-500">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
                   02
                 </p>
 
-                <p className="mt-2 text-[9px] uppercase tracking-[0.1em] text-white/40">
+                <p className="mt-2 text-[11px] uppercase tracking-[0.1em] text-white/55">
                   Adapt
                 </p>
               </div>
 
               <div className="py-5 pl-4">
-                <p className="font-mono text-[7px] uppercase tracking-[0.2em] text-red-500">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
                   03
                 </p>
 
-                <p className="mt-2 text-[9px] uppercase tracking-[0.1em] text-white/40">
+                <p className="mt-2 text-[11px] uppercase tracking-[0.1em] text-white/55">
                   Progress
                 </p>
               </div>

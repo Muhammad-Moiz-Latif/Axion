@@ -42,7 +42,7 @@ const sectionVariants: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -72,7 +72,7 @@ const marqueeVariants: Variants = {
   visible: {
     opacity: 1,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       delay: 0.25,
     },
   },
@@ -111,7 +111,7 @@ export default function LogoSlider() {
             initial={{ scaleX: 0 }}
             animate={isInView ? { scaleX: 1 } : { scaleX: 0 }}
             transition={{
-              duration: 1.1,
+              duration: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}
             className="
@@ -139,7 +139,7 @@ export default function LogoSlider() {
         >
           <span className="h-px w-6 bg-[#DC2626]" />
 
-          <span className="text-[9px] font-medium tracking-[0.28em] text-zinc-500">
+          <span className="text-[11px] font-medium tracking-[0.28em] text-zinc-400">
             PERFORMANCE ECOSYSTEM
           </span>
 
@@ -156,7 +156,7 @@ export default function LogoSlider() {
             PROVEN.
           </h2>
 
-          <p className="mt-3 max-w-md text-[11px] leading-5 tracking-wide text-zinc-600">
+          <p className="mt-3 max-w-md text-[11px] leading-5 tracking-wide text-zinc-500">
             Connected with the tools and platforms that power modern
             performance.
           </p>
@@ -229,15 +229,15 @@ export default function LogoSlider() {
 
       <div className="mx-auto max-w-[1500px] px-6 md:px-10">
         <div className="flex items-center justify-between border-t border-zinc-900 py-4">
-          <span className="text-[8px] uppercase tracking-[0.25em] text-zinc-700">
+          <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
             Integrated performance
           </span>
 
           <div className="flex items-center gap-2">
             <span className="size-1.5 rounded-full bg-[#DC2626]" />
 
-            <span className="text-[8px] uppercase tracking-[0.2em] text-zinc-700">
-              Live ecosystem
+            <span className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
+              Demo ecosystem
             </span>
           </div>
         </div>

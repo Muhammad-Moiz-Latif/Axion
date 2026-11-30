@@ -52,7 +52,7 @@ const reveal: Variants = {
         y: 0,
         filter: "blur(0px)",
         transition: {
-            duration: 0.75,
+            duration: 0.5,
             ease: [0.22, 1, 0.36, 1],
         },
     },
@@ -69,7 +69,7 @@ const cardReveal: Variants = {
         y: 0,
         scale: 1,
         transition: {
-            duration: 0.8,
+            duration: 0.5,
             ease: [0.22, 1, 0.36, 1],
         },
     },
@@ -115,8 +115,6 @@ const weeklyData = [42, 64, 51, 78, 68, 91, 84]
 function CornerMarks() {
     return (
         <>
-            <div className="pointer-events-none absolute left-4 top-4 h-8 w-8 border-l border-t border-white/[0.1]" />
-            <div className="pointer-events-none absolute right-4 top-4 h-8 w-8 border-r border-t border-white/[0.1]" />
             <div className="pointer-events-none absolute bottom-4 left-4 h-8 w-8 border-b border-l border-white/[0.1]" />
             <div className="pointer-events-none absolute bottom-4 right-4 h-8 w-8 border-b border-r border-white/[0.1]" />
         </>
@@ -129,7 +127,7 @@ function TelemetryLabel({
     children: React.ReactNode
 }) {
     return (
-        <span className="font-mono text-[8px] uppercase tracking-[0.22em] text-white/25">
+        <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-white/50">
             {children}
         </span>
     )
@@ -160,7 +158,7 @@ export default function DashboardPage() {
     })
 
     return (
-        <main
+        <main id="main"
             className={`${arimo.className} relative min-h-screen overflow-hidden bg-[#050505] text-white`}
         >
             {/* ==================================================================
@@ -217,15 +215,15 @@ export default function DashboardPage() {
                                 <span className="mt-1.5 h-1.5 w-1.5 bg-red-600 shadow-[0_0_12px_rgba(220,38,38,.8)]" />
 
                                 <div>
-                                    <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-red-500">
+                                    <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-red-500">
                                         AXION / PERFORMANCE
                                     </p>
 
-                                    <p className="mt-2 font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+                                    <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                                         Intelligence Division
                                     </p>
 
-                                    <p className="mt-8 font-mono text-[8px] uppercase tracking-[0.2em] text-white/15">
+                                    <p className="mt-8 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                                         MODULE / 01
                                     </p>
                                 </div>
@@ -233,7 +231,7 @@ export default function DashboardPage() {
 
                             {/* CENTER HERO */}
                             <motion.div variants={reveal}>
-                                <p className="mb-5 text-[9px] uppercase tracking-[0.3em] text-white/25">
+                                <p className="mb-5 text-[11px] uppercase tracking-[0.3em] text-white/50">
                                     PROGRESS INTELLIGENCE SYSTEM
                                 </p>
 
@@ -265,12 +263,12 @@ export default function DashboardPage() {
                                 <div className="mt-3 flex items-center gap-2">
                                     <span className="h-1.5 w-1.5 animate-pulse bg-red-500 shadow-[0_0_12px_rgba(220,38,38,.8)]" />
 
-                                    <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-white/60">
+                                    <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/60">
                                         LIVE / TRACKING
                                     </span>
                                 </div>
 
-                                <p className="mt-5 font-mono text-[8px] uppercase tracking-[0.18em] text-white/15">
+                                <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                                     DATA STREAM / ACTIVE
                                 </p>
                             </motion.div>
@@ -284,21 +282,21 @@ export default function DashboardPage() {
                             <div className="grid gap-5 sm:grid-cols-3">
                                 <div>
                                     <TelemetryLabel>OBJECTIVE</TelemetryLabel>
-                                    <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/45">
+                                    <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
                                         Understand progression
                                     </p>
                                 </div>
 
                                 <div>
                                     <TelemetryLabel>INPUT</TelemetryLabel>
-                                    <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/45">
+                                    <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
                                         Training data
                                     </p>
                                 </div>
 
                                 <div className="sm:text-right">
                                     <TelemetryLabel>OUTPUT</TelemetryLabel>
-                                    <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/45">
+                                    <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
                                         Measurable adaptation
                                     </p>
                                 </div>
@@ -364,7 +362,7 @@ export default function DashboardPage() {
                                             initial={{ x: "-110%" }}
                                             whileHover={{ x: "220%" }}
                                             transition={{
-                                                duration: 0.9,
+                                                duration: 0.5,
                                                 ease: "easeInOut",
                                             }}
                                             className="pointer-events-none absolute left-0 top-0 h-px w-1/3 bg-red-600"
@@ -374,11 +372,11 @@ export default function DashboardPage() {
 
                                             <div className="flex items-start justify-between">
                                                 <div>
-                                                    <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-red-500">
+                                                    <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
                                                         {metric.label}
                                                     </p>
 
-                                                    <p className="mt-2 font-mono text-[8px] uppercase tracking-[0.18em] text-white/20">
+                                                    <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                                                         SIGNAL / {metric.index}
                                                     </p>
                                                 </div>
@@ -395,13 +393,13 @@ export default function DashboardPage() {
                                                         {metric.value}
                                                     </span>
 
-                                                    <span className="mb-2 font-mono text-[8px] uppercase tracking-[0.18em] text-white/25">
+                                                    <span className="mb-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                                                         {metric.unit}
                                                     </span>
                                                 </div>
 
                                                 <div className="mt-7 border-t border-white/[0.07] pt-4">
-                                                    <p className="max-w-xs text-[10px] leading-5 text-white/30">
+                                                    <p className="max-w-xs text-[12px] leading-5 text-white/50">
                                                         {metric.description}
                                                     </p>
                                                 </div>
@@ -439,18 +437,18 @@ export default function DashboardPage() {
                                     <span className="mt-1.5 h-1.5 w-1.5 bg-red-600" />
 
                                     <div>
-                                        <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-red-500">
+                                        <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-red-500">
                                             AXION / ANALYTICS
                                         </p>
 
-                                        <p className="mt-2 font-mono text-[8px] uppercase tracking-[0.18em] text-white/20">
+                                        <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                                             Performance Model
                                         </p>
                                     </div>
                                 </motion.div>
 
                                 <motion.div variants={reveal}>
-                                    <p className="mb-5 text-[9px] uppercase tracking-[0.3em] text-white/25">
+                                    <p className="mb-5 text-[11px] uppercase tracking-[0.3em] text-white/50">
                                         TREND ANALYSIS / 30 DAYS
                                     </p>
 
@@ -474,7 +472,7 @@ export default function DashboardPage() {
                                     <div className="mt-2 flex items-center gap-2">
                                         <TrendingUp className="size-4 text-red-500" />
 
-                                        <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-white/60">
+                                        <span className="font-mono text-[12px] uppercase tracking-[0.15em] text-white/60">
                                             +24.8%
                                         </span>
                                     </div>
@@ -493,7 +491,7 @@ export default function DashboardPage() {
                                     <div className="flex items-center gap-3">
                                         <Activity className="size-3 text-red-500" />
 
-                                        <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/45">
+                                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
                                             WORKOUT PERFORMANCE
                                         </span>
                                     </div>
@@ -503,7 +501,7 @@ export default function DashboardPage() {
                                             VOLUME
                                         </TelemetryLabel>
 
-                                        <span className="font-mono text-[9px] text-white/60">
+                                        <span className="font-mono text-[11px] text-white/60">
                                             +24.8%
                                         </span>
 
@@ -584,7 +582,7 @@ export default function DashboardPage() {
                                                     ? { opacity: 1 }
                                                     : { opacity: 0 }
                                             }
-                                            transition={{ duration: 1.2, delay: 0.4 }}
+                                            transition={{ duration: 0.5, delay: 0.4 }}
                                         />
 
                                         {/* line */}
@@ -620,7 +618,7 @@ export default function DashboardPage() {
                                             }
                                             transition={{
                                                 pathLength: {
-                                                    duration: 1.8,
+                                                    duration: 0.5,
                                                     ease: [0.22, 1, 0.36, 1],
                                                 },
                                                 opacity: {
@@ -663,7 +661,7 @@ export default function DashboardPage() {
                                         {["100", "80", "60", "40", "20"].map((value) => (
                                             <span
                                                 key={value}
-                                                className="font-mono text-[7px] text-white/15"
+                                                className="font-mono text-[11px] text-white/50"
                                             >
                                                 {value}
                                             </span>
@@ -676,7 +674,7 @@ export default function DashboardPage() {
                                             (label) => (
                                                 <span
                                                     key={label}
-                                                    className="font-mono text-[7px] uppercase tracking-[0.12em] text-white/15"
+                                                    className="font-mono text-[11px] uppercase tracking-[0.12em] text-white/50"
                                                 >
                                                     {label}
                                                 </span>
@@ -749,14 +747,14 @@ export default function DashboardPage() {
                                                             : { height: 0 }
                                                     }
                                                     transition={{
-                                                        duration: 0.7,
+                                                        duration: 0.5,
                                                         delay: 0.3 + index * 0.07,
                                                         ease: [0.22, 1, 0.36, 1],
                                                     }}
                                                     className="absolute bottom-0 w-full bg-white/[0.1] transition-colors duration-300 group-hover/bar:bg-red-600"
                                                 />
 
-                                                <span className="absolute -bottom-6 left-1/2 -translate-x-1/2 font-mono text-[7px] text-white/15">
+                                                <span className="absolute -bottom-6 left-1/2 -translate-x-1/2 font-mono text-[11px] text-white/50">
                                                     {["M", "T", "W", "T", "F", "S", "S"][index]}
                                                 </span>
                                             </div>
@@ -778,7 +776,7 @@ export default function DashboardPage() {
                                             <div className="flex items-center gap-2">
                                                 <span className="h-1.5 w-1.5 bg-black" />
 
-                                                <span className="font-mono text-[8px] uppercase tracking-[0.2em]">
+                                                <span className="font-mono text-[11px] uppercase tracking-[0.2em]">
                                                     SYSTEM INSIGHT
                                                 </span>
                                             </div>
@@ -787,7 +785,7 @@ export default function DashboardPage() {
                                         </div>
 
                                         <div className="mt-12">
-                                            <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-black/55">
+                                            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-black/55">
                                                 PERFORMANCE SIGNAL
                                             </p>
 

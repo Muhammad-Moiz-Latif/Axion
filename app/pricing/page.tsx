@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function PricingPage() {
   return (
-    <main
+    <main id="main"
       className={`${arimo.className} relative min-h-screen overflow-hidden bg-[#050505] text-white`}
     >
       {/* ================================================================
@@ -53,8 +53,6 @@ export default function PricingPage() {
       </div>
 
       {/* Corner architecture */}
-      <div className="pointer-events-none fixed left-5 top-24 z-20 h-10 w-10 border-l border-t border-white/[0.08] md:left-10" />
-      <div className="pointer-events-none fixed right-5 top-24 z-20 h-10 w-10 border-r border-t border-white/[0.08] md:right-10" />
 
       <NavBar />
 

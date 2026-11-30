@@ -33,7 +33,7 @@ const reveal: Variants = {
         opacity: 1,
         y: 0,
         transition: {
-            duration: 0.8,
+            duration: 0.5,
             ease: [0.16, 1, 0.3, 1],
         },
     },
@@ -110,7 +110,7 @@ export default function CoachingPage() {
     });
 
     return (
-        <main
+        <main id="main"
             className={`${arimo.className} relative min-h-screen overflow-hidden bg-black text-white`}
         >
             {/* =========================================================
@@ -162,8 +162,6 @@ export default function CoachingPage() {
 
             <section className="relative min-h-[92vh] border-b border-white/[0.08] mt-20">
                 {/* architectural corners */}
-                <div className="absolute left-6 top-8 h-14 w-14 border-l border-t border-white/20 md:left-10" />
-                <div className="absolute right-6 top-8 h-14 w-14 border-r border-t border-white/20 md:right-10" />
 
                 <div className="absolute bottom-0 left-0 right-0 h-px bg-white/[0.08]" />
 
@@ -176,28 +174,28 @@ export default function CoachingPage() {
                         className="grid grid-cols-2 gap-8 border-b border-white/[0.08] pb-5 md:grid-cols-4"
                     >
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 AXION / COACHING
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-zinc-300/75">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.2em] text-zinc-300/75">
                                 Human Performance Division
                             </p>
                         </motion.div>
 
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 MODULE
                             </p>
-                            <p className="mt-2 font-mono text-[10px] text-zinc-300/75">
+                            <p className="mt-2 font-mono text-[12px] text-zinc-300/75">
                                 03 / 04
                             </p>
                         </motion.div>
 
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 PROTOCOL
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-zinc-300/75">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.2em] text-zinc-300/75">
                                 Individual
                             </p>
                         </motion.div>
@@ -207,7 +205,7 @@ export default function CoachingPage() {
                             className="flex items-center gap-2 md:justify-end"
                         >
                             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-red-500" />
-                            <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-red-400">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-red-400">
                                 Live coaching system
                             </span>
                         </motion.div>
@@ -225,15 +223,15 @@ export default function CoachingPage() {
                                 <motion.div
                                     initial={{ width: 0, opacity: 0 }}
                                     animate={{ width: 90, opacity: 1 }}
-                                    transition={{ duration: 0.9, delay: 0.2 }}
+                                    transition={{ duration: 0.5, delay: 0.2 }}
                                     className="mb-7 h-px bg-red-500"
                                 />
 
                                 <motion.p
                                     initial={{ opacity: 0, y: 12 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.7 }}
-                                    className="mb-5 text-[10px] uppercase tracking-[0.38em] text-red-400"
+                                    transition={{ duration: 0.5 }}
+                                    className="mb-5 text-[12px] uppercase tracking-[0.38em] text-red-400"
                                 >
                                     PRIVATE PERFORMANCE PROTOCOL
                                 </motion.p>
@@ -242,7 +240,7 @@ export default function CoachingPage() {
                                     initial={{ opacity: 0, y: 30 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{
-                                        duration: 1,
+                                        duration: 0.5,
                                         delay: 0.1,
                                         ease: [0.16, 1, 0.3, 1],
                                     }}
@@ -250,13 +248,13 @@ export default function CoachingPage() {
                                 >
                                     Training
                                     <br />
-                                    <span className="text-zinc-600/80">gets personal.</span>
+                                    <span className="text-zinc-500">gets personal.</span>
                                 </motion.h1>
 
                                 <motion.div
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.8, delay: 0.35 }}
+                                    transition={{ duration: 0.5, delay: 0.35 }}
                                     className="mt-10 flex max-w-2xl items-start gap-5"
                                 >
                                     <div className="mt-1 h-10 w-px bg-red-500/70" />
@@ -278,7 +276,7 @@ export default function CoachingPage() {
                                 initial={{ opacity: 0, x: 30 }}
                                 animate={{ opacity: 1, x: 0 }}
                                 transition={{
-                                    duration: 0.9,
+                                    duration: 0.5,
                                     delay: 0.5,
                                     ease: [0.16, 1, 0.3, 1],
                                 }}
@@ -288,11 +286,11 @@ export default function CoachingPage() {
                                 <div className="absolute bottom-0 right-0 h-8 w-8 border-b border-r border-white/20" />
 
                                 <div className="mb-8 flex items-center justify-between border-b border-white/[0.08] pb-4">
-                                    <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         COACH / ATHLETE
                                     </span>
 
-                                    <span className="flex items-center gap-2 font-mono text-[9px] text-red-400">
+                                    <span className="flex items-center gap-2 font-mono text-[11px] text-red-400">
                                         <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
                                         CONNECTED
                                     </span>
@@ -300,7 +298,7 @@ export default function CoachingPage() {
 
                                 <div className="space-y-6">
                                     <div>
-                                        <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                        <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                             SESSION STATE
                                         </p>
                                         <p className="mt-2 text-sm text-zinc-200/95">
@@ -309,7 +307,7 @@ export default function CoachingPage() {
                                     </div>
 
                                     <div>
-                                        <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                        <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                             NEXT DECISION
                                         </p>
                                         <p className="mt-2 text-sm text-zinc-200/95">
@@ -318,7 +316,7 @@ export default function CoachingPage() {
                                     </div>
 
                                     <div>
-                                        <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                        <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                             RESPONSE TIME
                                         </p>
                                         <p className="mt-2 font-mono text-sm text-zinc-200/95">
@@ -329,10 +327,10 @@ export default function CoachingPage() {
 
                                 <div className="mt-8 border-t border-white/[0.08] pt-4">
                                     <div className="flex items-center justify-between">
-                                        <span className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                        <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                             SYSTEM STATUS
                                         </span>
-                                        <span className="font-mono text-[10px] text-zinc-300/75">
+                                        <span className="font-mono text-[12px] text-zinc-300/75">
                                             03 / ONLINE
                                         </span>
                                     </div>
@@ -341,7 +339,7 @@ export default function CoachingPage() {
                                         <motion.div
                                             initial={{ width: 0 }}
                                             animate={{ width: "78%" }}
-                                            transition={{ duration: 1.5, delay: 1 }}
+                                            transition={{ duration: 0.5, delay: 1 }}
                                             className="h-full bg-red-500"
                                         />
                                     </div>
@@ -353,28 +351,28 @@ export default function CoachingPage() {
                     {/* bottom metadata */}
                     <div className="grid border-t border-white/[0.08] pt-5 md:grid-cols-3">
                         <div>
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 INPUT
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/75">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/75">
                                 Your body / your life / your objective
                             </p>
                         </div>
 
                         <div className="mt-5 md:mt-0">
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 ENGINE
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/75">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/75">
                                 Human judgement + performance data
                             </p>
                         </div>
 
                         <div className="mt-5 md:mt-0 md:text-right">
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 OUTPUT
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/75">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/75">
                                 Adaptation / execution / progress
                             </p>
                         </div>
@@ -392,7 +390,7 @@ export default function CoachingPage() {
                         <div>
                             <div className="flex items-center gap-3">
                                 <span className="h-px w-8 bg-red-500" />
-                                <span className="text-[9px] uppercase tracking-[0.3em] text-zinc-500">
+                                <span className="text-[11px] uppercase tracking-[0.3em] text-zinc-400">
                                     WHY COACHING
                                 </span>
                             </div>
@@ -400,7 +398,7 @@ export default function CoachingPage() {
                             <h2 className="mt-8 max-w-md text-4xl font-semibold leading-[0.95] tracking-[-0.04em] md:text-6xl">
                                 A program can guide you.
                                 <br />
-                                <span className="text-zinc-600/80">A coach can read you.</span>
+                                <span className="text-zinc-500">A coach can read you.</span>
                             </h2>
                         </div>
 
@@ -416,7 +414,7 @@ export default function CoachingPage() {
                                 signal, interpret the context and make the next decision.
                             </p>
 
-                            <div className="mt-10 flex items-center gap-3 font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <div className="mt-10 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 <Zap className="h-3 w-3 text-red-500" />
                                 Human intelligence layer activated
                             </div>
@@ -444,7 +442,7 @@ export default function CoachingPage() {
                             className="mb-14 flex items-end justify-between border-b border-white/[0.08] pb-6"
                         >
                             <div>
-                                <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                                <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                     AXION / COACHING PROTOCOL
                                 </p>
 
@@ -453,7 +451,7 @@ export default function CoachingPage() {
                                 </h2>
                             </div>
 
-                            <span className="hidden font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80 md:block">
+                            <span className="hidden font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400 md:block">
                                 03 STAGES / 01 OBJECTIVE
                             </span>
                         </motion.div>
@@ -489,12 +487,12 @@ export default function CoachingPage() {
                                                         <Icon className="h-4 w-4 text-zinc-400/75 transition-colors duration-300 group-hover:text-red-400" />
                                                     </div>
 
-                                                    <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-700">
+                                                    <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                         0{index + 1}
                                                     </span>
                                                 </div>
 
-                                                <p className="mt-10 text-[9px] uppercase tracking-[0.28em] text-red-400">
+                                                <p className="mt-10 text-[11px] uppercase tracking-[0.28em] text-red-400">
                                                     {signal.label}
                                                 </p>
 
@@ -530,7 +528,7 @@ export default function CoachingPage() {
                         animate={commandInView ? "visible" : "hidden"}
                     >
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                            <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                 AXION / COMMAND CENTER
                             </p>
 
@@ -538,7 +536,7 @@ export default function CoachingPage() {
                                 <h2 className="max-w-3xl text-4xl font-semibold leading-[0.95] tracking-[-0.045em] md:text-7xl">
                                     The coach is part of
                                     <br />
-                                    <span className="text-zinc-600/80">the system.</span>
+                                    <span className="text-zinc-500">the system.</span>
                                 </h2>
 
                                 <p className="max-w-xs text-sm leading-6 text-zinc-500">
@@ -592,7 +590,7 @@ export default function CoachingPage() {
 
                                 {/* telemetry labels */}
                                 <div className="absolute left-6 top-6">
-                                    <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         ATHLETE NODE
                                     </p>
                                     <p className="mt-2 font-mono text-xs text-zinc-300/75">
@@ -601,7 +599,7 @@ export default function CoachingPage() {
                                 </div>
 
                                 <div className="absolute right-6 top-6 text-right">
-                                    <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         SIGNAL
                                     </p>
                                     <p className="mt-2 font-mono text-xs text-red-400">
@@ -610,7 +608,7 @@ export default function CoachingPage() {
                                 </div>
 
                                 <div className="absolute bottom-6 left-6">
-                                    <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         CURRENT FOCUS
                                     </p>
                                     <p className="mt-2 text-sm text-zinc-300/75">
@@ -619,7 +617,7 @@ export default function CoachingPage() {
                                 </div>
 
                                 <div className="absolute bottom-6 right-6 text-right">
-                                    <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         ADAPTATION
                                     </p>
                                     <p className="mt-2 font-mono text-sm text-zinc-300/75">
@@ -634,12 +632,12 @@ export default function CoachingPage() {
                                     <div className="flex items-center gap-3">
                                         <UserRound className="h-4 w-4 text-zinc-500" />
 
-                                        <span className="text-[9px] uppercase tracking-[0.28em] text-zinc-400/75">
+                                        <span className="text-[11px] uppercase tracking-[0.28em] text-zinc-400/75">
                                             COACHING CHANNEL
                                         </span>
                                     </div>
 
-                                    <span className="flex items-center gap-2 font-mono text-[9px] text-red-400">
+                                    <span className="flex items-center gap-2 font-mono text-[11px] text-red-400">
                                         <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
                                         ONLINE
                                     </span>
@@ -648,7 +646,7 @@ export default function CoachingPage() {
                                 <div className="mt-8 space-y-1">
                                     <div className="flex items-end justify-between border-b border-white/[0.06] py-5">
                                         <div>
-                                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 LAST REVIEW
                                             </p>
                                             <p className="mt-2 text-sm text-zinc-200/95">
@@ -656,12 +654,12 @@ export default function CoachingPage() {
                                             </p>
                                         </div>
 
-                                        <ArrowUpRight className="h-4 w-4 text-zinc-600/80" />
+                                        <ArrowUpRight className="h-4 w-4 text-zinc-500" />
                                     </div>
 
                                     <div className="flex items-end justify-between border-b border-white/[0.06] py-5">
                                         <div>
-                                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 NEXT SESSION
                                             </p>
                                             <p className="mt-2 text-sm text-zinc-200/95">
@@ -669,12 +667,12 @@ export default function CoachingPage() {
                                             </p>
                                         </div>
 
-                                        <Timer className="h-4 w-4 text-zinc-600/80" />
+                                        <Timer className="h-4 w-4 text-zinc-500" />
                                     </div>
 
                                     <div className="flex items-end justify-between border-b border-white/[0.06] py-5">
                                         <div>
-                                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 CURRENT LOAD
                                             </p>
                                             <p className="mt-2 text-sm text-zinc-200/95">
@@ -682,12 +680,12 @@ export default function CoachingPage() {
                                             </p>
                                         </div>
 
-                                        <Activity className="h-4 w-4 text-zinc-600/80" />
+                                        <Activity className="h-4 w-4 text-zinc-500" />
                                     </div>
 
                                     <div className="flex items-end justify-between py-5">
                                         <div>
-                                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 COACH RESPONSE
                                             </p>
                                             <p className="mt-2 text-sm text-zinc-200/95">
@@ -695,7 +693,7 @@ export default function CoachingPage() {
                                             </p>
                                         </div>
 
-                                        <Shield className="h-4 w-4 text-zinc-600/80" />
+                                        <Shield className="h-4 w-4 text-zinc-500" />
                                     </div>
                                 </div>
 
@@ -707,7 +705,7 @@ export default function CoachingPage() {
                                         </div>
 
                                         <div>
-                                            <p className="text-[9px] uppercase tracking-[0.25em] text-red-400">
+                                            <p className="text-[11px] uppercase tracking-[0.25em] text-red-400">
                                                 SYSTEM MESSAGE
                                             </p>
                                             <p className="mt-1 text-xs text-zinc-300/75">
@@ -730,14 +728,14 @@ export default function CoachingPage() {
                 <div className="mx-auto max-w-[1500px] px-6 py-28 md:px-10 lg:px-16">
                     <div className="grid gap-14 lg:grid-cols-[0.65fr_1.35fr]">
                         <div>
-                            <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                            <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                 COACHING PRINCIPLES
                             </p>
 
                             <h2 className="mt-6 text-4xl font-semibold leading-[0.95] tracking-[-0.04em] md:text-6xl">
                                 Human where
                                 <br />
-                                <span className="text-zinc-600/80">it matters.</span>
+                                <span className="text-zinc-500">it matters.</span>
                             </h2>
                         </div>
 
@@ -750,7 +748,7 @@ export default function CoachingPage() {
                                         key={item.number}
                                         className="group grid grid-cols-[70px_1fr_auto] items-center gap-5 border-b border-white/[0.08] py-7"
                                     >
-                                        <span className="font-mono text-[10px] text-zinc-700">
+                                        <span className="font-mono text-[12px] text-zinc-400">
                                             {item.number}
                                         </span>
 
@@ -759,12 +757,12 @@ export default function CoachingPage() {
                                                 {item.title}
                                             </h3>
 
-                                            <p className="mt-1 text-sm text-zinc-600/80">
+                                            <p className="mt-1 text-sm text-zinc-500">
                                                 {item.copy}
                                             </p>
                                         </div>
 
-                                        <Icon className="h-4 w-4 text-zinc-700 transition-colors duration-300 group-hover:text-red-400" />
+                                        <Icon className="h-4 w-4 text-zinc-500 transition-colors duration-300 group-hover:text-red-400" />
                                     </div>
                                 );
                             })}
@@ -783,14 +781,14 @@ export default function CoachingPage() {
                 </div>
 
                 <div className="relative mx-auto max-w-[1500px] px-6 py-36 text-center md:px-10 lg:px-16">
-                    <p className="text-[9px] uppercase tracking-[0.4em] text-red-400">
+                    <p className="text-[11px] uppercase tracking-[0.4em] text-red-400">
                         AXION / COACHING DIVISION
                     </p>
 
                     <h2 className="mx-auto mt-8 max-w-5xl text-[clamp(3rem,7vw,7.5rem)] font-semibold leading-[0.88] tracking-[-0.065em]">
                         You bring the
                         <br />
-                        <span className="text-zinc-600/80">ambition.</span>
+                        <span className="text-zinc-500">ambition.</span>
                     </h2>
 
                     <p className="mx-auto mt-8 max-w-xl text-sm leading-7 text-zinc-500 md:text-base">
@@ -800,7 +798,7 @@ export default function CoachingPage() {
                     <div className="mx-auto mt-12 flex max-w-md items-center justify-center gap-4">
                         <div className="h-px flex-1 bg-white/[0.08]" />
 
-                        <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                             READY / 03
                         </span>
 

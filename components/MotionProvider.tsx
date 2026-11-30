@@ -1,6 +1,6 @@
 "use client"
 
-import { LazyMotion } from "framer-motion"
+import { LazyMotion, MotionConfig } from "framer-motion"
 import type { ReactNode } from "react"
 
 // Loaded on demand so the animation engine stays out of the initial bundle.
@@ -9,5 +9,9 @@ const loadFeatures = () =>
   import("./motion-features").then((mod) => mod.default)
 
 export default function MotionProvider({ children }: { children: ReactNode }) {
-  return <LazyMotion features={loadFeatures}>{children}</LazyMotion>
+  return (
+    <MotionConfig reducedMotion="user">
+      <LazyMotion features={loadFeatures}>{children}</LazyMotion>
+    </MotionConfig>
+  )
 }

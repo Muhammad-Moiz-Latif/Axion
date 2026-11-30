@@ -51,7 +51,7 @@ const revealUp: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease,
     },
   },
@@ -66,7 +66,7 @@ const revealLeft: Variants = {
     opacity: 1,
     x: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease,
     },
   },
@@ -81,7 +81,7 @@ const revealRight: Variants = {
     opacity: 1,
     x: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease,
     },
   },
@@ -185,20 +185,20 @@ function PrincipleCard({
 
       <div className="flex gap-5">
         <div className="flex w-10 shrink-0 flex-col justify-between">
-          <span className="font-mono text-[10px] tracking-[0.2em] text-zinc-600">
+          <span className="font-mono text-[12px] tracking-[0.2em] text-zinc-400">
             {item.number}
           </span>
 
           <Icon
             size={16}
             strokeWidth={1.5}
-            className="text-zinc-600 transition-colors duration-500 group-hover:text-[#DC2626]"
+            className="text-zinc-500 transition-colors duration-500 group-hover:text-[#DC2626]"
           />
         </div>
 
         <div className="flex-1">
           <div className="mb-2 flex items-center gap-3">
-            <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-[#DC2626]">
+            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-[#DC2626]">
               {item.metric}
             </span>
 
@@ -231,7 +231,7 @@ function PrincipleCard({
         <ArrowUpRight
           size={17}
           strokeWidth={1.5}
-          className="mt-1 text-zinc-700 transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-white"
+          className="mt-1 text-zinc-500 transition-all duration-500 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-white"
         />
       </div>
     </motion.div>
@@ -252,18 +252,18 @@ function TelemetryStat({
     >
       {/* Top metadata */}
       <div className="flex items-center justify-between">
-        <span className="font-mono text-[9px] tracking-[0.2em] text-zinc-600">
+        <span className="font-mono text-[11px] tracking-[0.2em] text-zinc-400">
           0{index + 1}
         </span>
 
-        <span className="flex items-center gap-2 font-mono text-[9px] tracking-[0.18em] text-zinc-600">
+        <span className="flex items-center gap-2 font-mono text-[11px] tracking-[0.18em] text-zinc-400">
           <motion.span
             initial={{ opacity: 0 }}
             whileInView={{ opacity: [0, 1, 0.5, 1] }}
             viewport={{ once: true }}
             transition={{
               delay: 0.35 + index * 0.12,
-              duration: 0.7,
+              duration: 0.5,
             }}
             className="h-1.5 w-1.5 rounded-full bg-[#DC2626]"
           />
@@ -313,7 +313,7 @@ function TelemetryStat({
           )}
         </div>
 
-        <p className="mt-2 font-mono text-[9px] tracking-[0.2em] text-zinc-500">
+        <p className="mt-2 font-mono text-[11px] tracking-[0.2em] text-zinc-400">
           {stat.label}
         </p>
       </div>
@@ -325,7 +325,7 @@ function TelemetryStat({
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{
-          duration: 1,
+          duration: 0.5,
           delay: 0.45 + index * 0.14,
           ease,
         }}
@@ -386,12 +386,12 @@ export default function WhyChooseUs() {
             <div className="flex items-center gap-3">
               <span className="h-1.5 w-1.5 rounded-full bg-[#DC2626]" />
 
-              <span className="font-mono text-[10px] uppercase tracking-[0.28em] text-zinc-500">
+              <span className="font-mono text-[12px] uppercase tracking-[0.28em] text-zinc-400">
                 AXION / WHY AXION
               </span>
             </div>
 
-            <div className="hidden items-center gap-6 font-mono text-[9px] uppercase tracking-[0.2em] text-zinc-600 md:flex">
+            <div className="hidden items-center gap-6 font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400 md:flex">
               <span>Protocol / 004</span>
               <span>System / Active</span>
             </div>
@@ -399,14 +399,14 @@ export default function WhyChooseUs() {
 
           <div className="grid gap-10 lg:grid-cols-[1fr_360px] lg:items-end">
             <motion.div variants={revealLeft}>
-              <p className="mb-5 font-mono text-[10px] uppercase tracking-[0.28em] text-[#DC2626]">
+              <p className="mb-5 font-mono text-[12px] uppercase tracking-[0.28em] text-[#DC2626]">
                 The Axion difference
               </p>
 
               <h2 className="max-w-4xl text-5xl font-medium leading-[0.95] tracking-[-0.045em] md:text-7xl lg:text-[86px]">
                 Built on evidence.
                 <br />
-                <span className="text-zinc-600">
+                <span className="text-zinc-500">
                   Driven by progress.
                 </span>
               </h2>
@@ -423,7 +423,7 @@ export default function WhyChooseUs() {
                   className="text-[#DC2626]"
                 />
 
-                <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-zinc-500">
+                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                   Integrated methodology
                 </span>
               </div>
@@ -454,7 +454,7 @@ export default function WhyChooseUs() {
 
             {/* Subject metadata */}
             <div className="absolute left-6 top-6 z-20">
-              <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+              <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                 Subject
               </p>
 
@@ -467,7 +467,7 @@ export default function WhyChooseUs() {
             <div className="absolute right-6 top-6 z-20 flex items-center gap-2">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#DC2626]" />
 
-              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-zinc-600">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                 Analysis live
               </span>
             </div>
@@ -490,7 +490,7 @@ export default function WhyChooseUs() {
                   }
               }
               transition={{
-                duration: 1.5,
+                duration: 0.5,
                 ease,
               }}
               className="absolute inset-0"
@@ -540,7 +540,7 @@ export default function WhyChooseUs() {
                   }
               }
               transition={{
-                duration: 0.8,
+                duration: 0.5,
                 delay: 1,
                 ease,
               }}
@@ -576,7 +576,7 @@ export default function WhyChooseUs() {
             {/* Bottom telemetry */}
             <div className="absolute bottom-6 left-6 right-6 z-20 flex items-end justify-between">
               <div>
-                <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-zinc-600">
+                <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                   Analysis protocol
                 </p>
 
@@ -586,11 +586,11 @@ export default function WhyChooseUs() {
               </div>
 
               <div className="text-right">
-                <p className="font-mono text-[9px] tracking-[0.2em] text-zinc-600">
+                <p className="font-mono text-[11px] tracking-[0.2em] text-zinc-400">
                   AX / 004
                 </p>
 
-                <p className="mt-1 font-mono text-[9px] tracking-[0.15em] text-[#DC2626]">
+                <p className="mt-1 font-mono text-[11px] tracking-[0.15em] text-[#DC2626]">
                   ONLINE
                 </p>
               </div>
@@ -606,11 +606,11 @@ export default function WhyChooseUs() {
               variants={revealUp}
               className="mb-2 flex items-center justify-between"
             >
-              <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-zinc-600">
+              <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-zinc-400">
                 Performance principles
               </span>
 
-              <span className="font-mono text-[9px] tracking-[0.18em] text-zinc-700">
+              <span className="font-mono text-[11px] tracking-[0.18em] text-zinc-400">
                 03 SYSTEMS / 01 OBJECTIVE
               </span>
             </motion.div>
@@ -630,7 +630,7 @@ export default function WhyChooseUs() {
             >
               <div className="flex items-start justify-between gap-8">
                 <div>
-                  <p className="mb-2 font-mono text-[9px] uppercase tracking-[0.22em] text-zinc-600">
+                  <p className="mb-2 font-mono text-[11px] uppercase tracking-[0.22em] text-zinc-400">
                     Our objective
                   </p>
 
@@ -663,18 +663,18 @@ export default function WhyChooseUs() {
         >
           <div className="mb-4 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-zinc-600">
+              <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-zinc-400">
                 Performance telemetry
               </span>
 
               <span className="h-px w-8 bg-zinc-800" />
 
-              <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-[#DC2626]">
+              <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#DC2626]">
                 Live data
               </span>
             </div>
 
-            <span className="hidden font-mono text-[9px] tracking-[0.18em] text-zinc-700 md:block">
+            <span className="hidden font-mono text-[11px] tracking-[0.18em] text-zinc-400 md:block">
               AXION / 2026
             </span>
           </div>
@@ -703,7 +703,7 @@ export default function WhyChooseUs() {
         >
           <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
             <div className="flex items-center gap-5">
-              <span className="font-mono text-[10px] tracking-[0.2em] text-[#DC2626]">
+              <span className="font-mono text-[12px] tracking-[0.2em] text-[#DC2626]">
                 AX / 04
               </span>
 
@@ -715,7 +715,7 @@ export default function WhyChooseUs() {
             </div>
 
             <div className="flex items-center gap-3">
-              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-zinc-600">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                 Continue the system
               </span>
 

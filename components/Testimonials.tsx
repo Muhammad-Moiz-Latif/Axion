@@ -109,7 +109,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -350,11 +350,11 @@ export default function Testimonials() {
             <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-red-600 shadow-[0_0_12px_rgba(220,38,38,.8)]" />
 
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-red-500">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.28em] text-red-500">
                 AXION / FIELD REPORTS
               </p>
 
-              <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-white/30">
+              <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-white/50">
                 Human Performance Division
               </p>
             </div>
@@ -366,7 +366,7 @@ export default function Testimonials() {
             variants={revealVariants}
             className="max-w-4xl"
           >
-            <p className="mb-5 text-[10px] uppercase tracking-[0.3em] text-white/35">
+            <p className="mb-5 text-[12px] uppercase tracking-[0.3em] text-white/50">
               Real people. Real adaptation.
             </p>
 
@@ -386,7 +386,7 @@ export default function Testimonials() {
             variants={revealVariants}
             className="flex flex-col justify-end lg:items-end"
           >
-            <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/25">
+            <div className="font-mono text-[12px] uppercase tracking-[0.2em] text-white/50">
               TESTIMONIAL INDEX
             </div>
 
@@ -440,7 +440,7 @@ export default function Testimonials() {
               : { scaleX: 0, opacity: 0 }
           }
           transition={{
-            duration: 1,
+            duration: 0.5,
             delay: 0.25,
             ease: [0.22, 1, 0.36, 1],
           }}
@@ -461,7 +461,7 @@ export default function Testimonials() {
             variants={revealVariants}
             className="hidden items-center gap-3 sm:flex"
           >
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/25">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               SELECT REPORT
             </span>
 
@@ -532,7 +532,7 @@ export default function Testimonials() {
 
           <motion.div
             variants={revealVariants}
-            className="hidden font-mono text-[9px] uppercase tracking-[0.2em] text-white/20 md:block"
+            className="hidden font-mono text-[11px] uppercase tracking-[0.2em] text-white/50 md:block"
           >
             VERIFIED ATHLETE FEEDBACK
           </motion.div>
@@ -600,12 +600,12 @@ export default function Testimonials() {
                             }`}
                         />
 
-                        <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/35">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                           FIELD REPORT
                         </span>
                       </div>
 
-                      <div className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/20">
+                      <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                         FR-{String(
                           testimonial.id
                         ).padStart(3, "0")}
@@ -664,18 +664,18 @@ export default function Testimonials() {
                               {testimonial.name}
                             </p>
 
-                            <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-white/30">
+                            <p className="mt-1 text-[12px] uppercase tracking-[0.15em] text-white/50">
                               {testimonial.role}
                             </p>
                           </div>
                         </div>
 
                         <div className="mt-8">
-                          <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+                          <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                             DISCIPLINE
                           </p>
 
-                          <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-red-500">
+                          <p className="mt-1 text-[12px] uppercase tracking-[0.15em] text-red-500">
                             {testimonial.category}
                           </p>
                         </div>
@@ -692,7 +692,7 @@ export default function Testimonials() {
 
                         <div className="relative">
                           <div className="mb-8 flex items-center gap-3">
-                            <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-red-500">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-red-500">
                               VERIFIED
                             </span>
 
@@ -738,7 +738,7 @@ export default function Testimonials() {
                         {/* Bottom telemetry */}
 
                         <div className="mt-12">
-                          <div className="mb-4 flex items-center justify-between font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+                          <div className="mb-4 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                             <span>
                               SYSTEM RESPONSE
                             </span>
@@ -756,7 +756,7 @@ export default function Testimonials() {
                                   : "18%",
                               }}
                               transition={{
-                                duration: 0.8,
+                                duration: 0.5,
                                 ease: [
                                   0.22,
                                   1,
@@ -769,11 +769,11 @@ export default function Testimonials() {
                           </div>
 
                           <div className="mt-4 flex items-center justify-between">
-                            <span className="font-mono text-[8px] uppercase tracking-[0.18em] text-white/15">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                               AXION PERFORMANCE LAB
                             </span>
 
-                            <span className="font-mono text-[8px] text-white/15">
+                            <span className="font-mono text-[11px] text-white/50">
                               0{testimonial.id}
                             </span>
                           </div>
@@ -791,7 +791,7 @@ export default function Testimonials() {
                             opacity: 1,
                           }}
                           transition={{
-                            duration: 0.9,
+                            duration: 0.5,
                             ease: "easeInOut",
                           }}
                           className="pointer-events-none absolute left-0 top-0 h-px w-1/2 bg-gradient-to-r from-transparent via-red-500/70 to-transparent"
@@ -838,20 +838,20 @@ export default function Testimonials() {
               }
           }
           transition={{
-            duration: 0.7,
+            duration: 0.5,
             delay: 0.45,
             ease: [0.22, 1, 0.36, 1],
           }}
           className="mt-8 flex flex-col gap-5 border-t border-white/[0.07] pt-5 sm:flex-row sm:items-center sm:justify-between"
         >
           <div className="flex items-center gap-4">
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/20">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               DRAG TO EXPLORE
             </span>
 
             <div className="hidden h-px w-16 bg-white/10 sm:block" />
 
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-red-500/70">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500/70">
               LIVE FEEDBACK
             </span>
           </div>
@@ -859,11 +859,11 @@ export default function Testimonials() {
           <div className="flex items-center gap-3">
             <div className="h-1 w-1 rounded-full bg-red-500" />
 
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/20">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               SYSTEM STATUS
             </span>
 
-            <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/50">
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               OPERATIONAL
             </span>
           </div>
@@ -890,14 +890,14 @@ export default function Testimonials() {
               }
           }
           transition={{
-            duration: 0.8,
+            duration: 0.5,
             delay: 0.6,
             ease: [0.22, 1, 0.36, 1],
           }}
           className="mt-24 grid gap-8 border-t border-white/[0.08] pt-10 md:grid-cols-[1fr_auto]"
         >
           <div>
-            <p className="font-mono text-[9px] uppercase tracking-[0.25em] text-red-500">
+            <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
               AXION / PROOF OF WORK
             </p>
 

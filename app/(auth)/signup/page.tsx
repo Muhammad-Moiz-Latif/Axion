@@ -1,6 +1,7 @@
 "use client"
 
 import { Arimo } from "next/font/google"
+import { useDemoSubmit } from "@/components/ui/use-demo-submit"
 import Image from "next/image"
 import Link from "next/link"
 import { m as motion } from "framer-motion"
@@ -51,8 +52,9 @@ const fadeUp: Variants = {
 }
 
 export default function SignupPage() {
+  const { onSubmit, notice, status } = useDemoSubmit("Demo only: no account was created.")
     return (
-        <main
+        <main id="main"
             className={`relative min-h-screen overflow-hidden bg-black text-white ${arimo.className}`}
         >
             {/* =========================================================
@@ -130,7 +132,7 @@ export default function SignupPage() {
                     >
                         <span className="h-px w-10 bg-[#DC2626]" />
 
-                        <span className="text-[10px] uppercase tracking-[0.3em] text-zinc-400">
+                        <span className="text-[12px] uppercase tracking-[0.3em] text-zinc-400">
                             Begin your protocol
                         </span>
                     </motion.div>
@@ -160,7 +162,7 @@ export default function SignupPage() {
                     >
                         <span className="size-1.5 rounded-full bg-[#DC2626] shadow-[0_0_10px_rgba(220,38,38,0.8)]" />
 
-                        <span className="text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                        <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                             Precision training system
                         </span>
                     </motion.div>
@@ -180,7 +182,7 @@ export default function SignupPage() {
                         {/* heading */}
                         <div className="mb-8">
                             <div className="mb-4 flex items-center gap-2">
-                                <span className="text-[10px] uppercase tracking-[0.25em] text-[#DC2626]">
+                                <span className="text-[12px] uppercase tracking-[0.25em] text-[#DC2626]">
                                     New member
                                 </span>
 
@@ -196,21 +198,21 @@ export default function SignupPage() {
                             </p>
                         </div>
 
-                        <form className="space-y-4">
+                        <form noValidate={false} onSubmit={onSubmit} className="space-y-4">
 
                             {/* name */}
                             <motion.div variants={fadeUp}>
                                 <label
                                     htmlFor="name"
-                                    className="mb-2 block text-[10px] uppercase tracking-[0.18em] text-zinc-500"
+                                    className="mb-2 block text-[12px] uppercase tracking-[0.18em] text-zinc-400"
                                 >
                                     Full name
                                 </label>
 
                                 <div className="relative">
-                                    <UserRound className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-600" />
+                                    <UserRound className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                    <Input
+                                    <Input required
                                         id="name"
                                         type="text"
                                         placeholder="Your name"
@@ -224,15 +226,15 @@ export default function SignupPage() {
                             <motion.div variants={fadeUp}>
                                 <label
                                     htmlFor="email"
-                                    className="mb-2 block text-[10px] uppercase tracking-[0.18em] text-zinc-500"
+                                    className="mb-2 block text-[12px] uppercase tracking-[0.18em] text-zinc-400"
                                 >
                                     Email address
                                 </label>
 
                                 <div className="relative">
-                                    <Mail className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-600" />
+                                    <Mail className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                    <Input
+                                    <Input required
                                         id="email"
                                         type="email"
                                         placeholder="you@example.com"
@@ -246,15 +248,15 @@ export default function SignupPage() {
                             <motion.div variants={fadeUp}>
                                 <label
                                     htmlFor="password"
-                                    className="mb-2 block text-[10px] uppercase tracking-[0.18em] text-zinc-500"
+                                    className="mb-2 block text-[12px] uppercase tracking-[0.18em] text-zinc-400"
                                 >
                                     Password
                                 </label>
 
                                 <div className="relative">
-                                    <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-600" />
+                                    <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                    <Input
+                                    <Input required
                                         id="password"
                                         type="password"
                                         placeholder="Create a secure password"
@@ -270,7 +272,7 @@ export default function SignupPage() {
                                     <span className="h-[2px] flex-1 bg-zinc-900" />
                                 </div>
 
-                                <p className="mt-1 text-[9px] text-zinc-700">
+                                <p className="mt-1 text-[11px] text-zinc-400">
                                     Use at least 8 characters.
                                 </p>
                             </motion.div>
@@ -282,6 +284,7 @@ export default function SignupPage() {
                             >
                                 <Button
                                     type="submit"
+  disabled={status === "sending"}
                                     className="group h-12 w-full justify-between px-5"
                                 >
                                     <span>Create your account</span>
@@ -290,13 +293,14 @@ export default function SignupPage() {
                                 </Button>
                             </motion.div>
 
-                        </form>
+                        {notice}
+</form>
 
                         {/* divider */}
                         <div className="my-7 flex items-center gap-4">
                             <div className="h-px flex-1 bg-zinc-900" />
 
-                            <span className="text-[9px] uppercase tracking-[0.2em] text-zinc-700">
+                            <span className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
                                 or
                             </span>
 
@@ -323,7 +327,7 @@ export default function SignupPage() {
                             variants={fadeUp}
                             className="mt-8 text-center"
                         >
-                            <p className="text-xs text-zinc-600">
+                            <p className="text-xs text-zinc-500">
                                 Already a member?
                                 <Link
                                     href="/login"
@@ -337,7 +341,7 @@ export default function SignupPage() {
                         {/* security */}
                         <motion.div
                             variants={fadeUp}
-                            className="mt-10 flex items-center justify-center gap-2 text-[9px] uppercase tracking-[0.18em] text-zinc-700"
+                            className="mt-10 flex items-center justify-center gap-2 text-[11px] uppercase tracking-[0.18em] text-zinc-400"
                         >
                             <ShieldCheck className="size-3.5" />
                             Your data stays yours
@@ -348,7 +352,7 @@ export default function SignupPage() {
             </motion.div>
 
             {/* bottom metadata */}
-            <div className="pointer-events-none absolute bottom-5 left-13 z-20 hidden items-center gap-3 text-[8px] uppercase tracking-[0.25em] text-zinc-700 lg:flex">
+            <div className="pointer-events-none absolute bottom-5 left-13 z-20 hidden items-center gap-3 text-[11px] uppercase tracking-[0.25em] text-zinc-400 lg:flex">
                 <span>AXN / 002</span>
                 <span className="h-px w-8 bg-zinc-800" />
                 <span>Member onboarding</span>

@@ -1,6 +1,7 @@
 "use client"
 
 import { Input } from "@/components/ui/input"
+import { useDemoSubmit } from "@/components/ui/use-demo-submit"
 import { Textarea } from "@/components/ui/textarea"
 import NavBar from "@/components/Nav"
 import JoinUs from "@/components/JoinUs"
@@ -29,7 +30,7 @@ const reveal: Variants = {
         y: 0,
         filter: "blur(0px)",
         transition: {
-            duration: 0.7,
+            duration: 0.5,
             ease: [0.16, 1, 0.3, 1],
         },
     },
@@ -68,6 +69,7 @@ const infoReveal: Variants = {
 }
 
 export default function ContactPage() {
+  const { onSubmit, notice, status } = useDemoSubmit("Message received. This is a demo, so nothing was sent.")
     const contactRef = useRef<HTMLElement | null>(null)
 
     const isInView = useInView(contactRef, {
@@ -76,7 +78,7 @@ export default function ContactPage() {
     })
 
     return (
-        <main className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
+        <main id="main" className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
             <NavBar />
 
             {/* =========================================================
@@ -120,10 +122,6 @@ export default function ContactPage() {
 
                 {/* Architectural corners */}
 
-                <div className="pointer-events-none absolute left-5 top-28 h-10 w-10 border-l border-t border-white/[0.08] md:left-10" />
-
-                <div className="pointer-events-none absolute right-5 top-28 h-10 w-10 border-r border-t border-white/[0.08] md:right-10" />
-
                 <div className="pointer-events-none absolute bottom-8 left-5 h-10 w-10 border-b border-l border-white/[0.08] md:left-10" />
 
                 <div className="pointer-events-none absolute bottom-8 right-5 h-10 w-10 border-b border-r border-white/[0.08] md:right-10" />
@@ -144,12 +142,12 @@ export default function ContactPage() {
                         <div className="flex items-center gap-3">
                             <span className="size-1.5 bg-red-600 shadow-[0_0_10px_rgba(220,38,38,.7)]" />
 
-                            <span className="font-mono text-[8px] uppercase tracking-[0.3em] text-red-500">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-red-500">
                                 AXION / CONTACT
                             </span>
                         </div>
 
-                        <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-white/25 sm:block">
+                        <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-white/50 sm:block">
                             COMMUNICATION CHANNEL / 001
                         </span>
                     </motion.div>
@@ -166,7 +164,7 @@ export default function ContactPage() {
                             >
                                 <span className="h-px w-10 bg-red-500" />
 
-                                <span className="text-[8px] uppercase tracking-[0.38em] text-white/35">
+                                <span className="text-[11px] uppercase tracking-[0.38em] text-white/50">
                                     Open Channel
                                 </span>
                             </motion.div>
@@ -211,18 +209,18 @@ export default function ContactPage() {
                                 <div className="h-px w-12 bg-white/10" />
 
                                 <div className="text-right">
-                                    <p className="font-mono text-[7px] uppercase tracking-[0.28em] text-white/25">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-white/50">
                                         Channel
                                     </p>
 
-                                    <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.18em] text-white/50">
+                                    <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                                         HUMAN / SUPPORT
                                     </p>
 
                                     <div className="mt-2 flex items-center justify-end gap-2">
                                         <span className="size-1 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,.6)]" />
 
-                                        <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/25">
+                                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                                             ONLINE
                                         </span>
                                     </div>
@@ -248,7 +246,7 @@ export default function ContactPage() {
 
                             <div className="flex items-center justify-between border-b border-white/[0.07] px-6 py-5 md:px-8">
                                 <div>
-                                    <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                                         MESSAGE / 001
                                     </p>
 
@@ -257,24 +255,24 @@ export default function ContactPage() {
                                     </h2>
                                 </div>
 
-                                <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/25">
+                                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                                     INPUT
                                 </span>
                             </div>
 
-                            <form className="p-6 md:p-8">
+                            <form noValidate={false} onSubmit={onSubmit} className="p-6 md:p-8">
                                 <div className="grid gap-7 md:grid-cols-2">
                                     {/* Name */}
 
                                     <motion.div variants={fieldReveal}>
                                         <label
                                             htmlFor="name"
-                                            className="mb-3 block font-mono text-[7px] uppercase tracking-[0.25em] text-white/25"
+                                            className="mb-3 block font-mono text-[11px] uppercase tracking-[0.25em] text-white/50"
                                         >
                                             01 / Name
                                         </label>
 
-                                        <Input
+                                        <Input required
                                             id="name"
                                             type="text"
                                             placeholder="YOUR NAME"
@@ -286,7 +284,7 @@ export default function ContactPage() {
                                                 border-white/10
                                                 bg-transparent
                                                 px-0
-                                                text-[10px]
+                                                text-[12px]
                                                 uppercase
                                                 tracking-[0.12em]
                                                 text-white
@@ -305,12 +303,12 @@ export default function ContactPage() {
                                     <motion.div variants={fieldReveal}>
                                         <label
                                             htmlFor="email"
-                                            className="mb-3 block font-mono text-[7px] uppercase tracking-[0.25em] text-white/25"
+                                            className="mb-3 block font-mono text-[11px] uppercase tracking-[0.25em] text-white/50"
                                         >
                                             02 / Email
                                         </label>
 
-                                        <Input
+                                        <Input required
                                             id="email"
                                             type="email"
                                             placeholder="YOUR EMAIL"
@@ -322,7 +320,7 @@ export default function ContactPage() {
                         border-white/10
                         bg-transparent
                         px-0
-                        text-[10px]
+                        text-[12px]
                         uppercase
                         tracking-[0.12em]
                         text-white
@@ -343,12 +341,12 @@ export default function ContactPage() {
                                 <motion.div variants={fieldReveal} className="mt-7">
                                     <label
                                         htmlFor="subject"
-                                        className="mb-3 block font-mono text-[7px] uppercase tracking-[0.25em] text-white/25"
+                                        className="mb-3 block font-mono text-[11px] uppercase tracking-[0.25em] text-white/50"
                                     >
                                         03 / Subject
                                     </label>
 
-                                    <Input
+                                    <Input required
                                         id="subject"
                                         type="text"
                                         placeholder="WHAT CAN WE HELP WITH?"
@@ -360,7 +358,7 @@ export default function ContactPage() {
                       border-white/10
                       bg-transparent
                       px-0
-                      text-[10px]
+                      text-[12px]
                       uppercase
                       tracking-[0.12em]
                       text-white
@@ -380,12 +378,12 @@ export default function ContactPage() {
                                 <motion.div variants={fieldReveal} className="mt-7">
                                     <label
                                         htmlFor="message"
-                                        className="mb-3 block font-mono text-[7px] uppercase tracking-[0.25em] text-white/25"
+                                        className="mb-3 block font-mono text-[11px] uppercase tracking-[0.25em] text-white/50"
                                     >
                                         04 / Message
                                     </label>
 
-                                    <Textarea
+                                    <Textarea required
                                         id="message"
                                         placeholder="WRITE YOUR MESSAGE"
                                         rows={6}
@@ -399,7 +397,7 @@ export default function ContactPage() {
                       bg-transparent
                       px-0
                       py-3
-                      text-[10px]
+                      text-[12px]
                       uppercase
                       leading-6
                       tracking-[0.12em]
@@ -421,13 +419,14 @@ export default function ContactPage() {
                                     variants={fieldReveal}
                                     className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
                                 >
-                                    <p className="max-w-[250px] font-mono text-[7px] uppercase leading-5 tracking-[0.18em] text-white/25">
+                                    <p className="max-w-[250px] font-mono text-[11px] uppercase leading-5 tracking-[0.18em] text-white/50">
                                         Your information is used only to respond to your
                                         communication.
                                     </p>
 
                                     <motion.button
                                         type="submit"
+  disabled={status === "sending"}
                                         whileTap={{ scale: 0.98 }}
                                         className="
                       group
@@ -440,7 +439,7 @@ export default function ContactPage() {
                       overflow-hidden
                       bg-red-600
                       px-8
-                      text-[9px]
+                      text-[11px]
                       font-semibold
                       uppercase
                       tracking-[0.16em]
@@ -469,7 +468,8 @@ export default function ContactPage() {
                                         </span>
                                     </motion.button>
                                 </motion.div>
-                            </form>
+                            {notice}
+</form>
                         </motion.div>
 
                         {/* =================================================
@@ -484,11 +484,11 @@ export default function ContactPage() {
 
                             <div className="border-b border-white/[0.07] p-6 md:p-8">
                                 <div className="flex items-center justify-between">
-                                    <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                                         DIRECTORY
                                     </p>
 
-                                    <span className="font-mono text-[8px] text-white/10">
+                                    <span className="font-mono text-[11px] text-white/50">
                                         01
                                     </span>
                                 </div>
@@ -497,7 +497,7 @@ export default function ContactPage() {
                                     {/* Email */}
 
                                     <div>
-                                        <p className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+                                        <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                                             Email
                                         </p>
 
@@ -512,7 +512,7 @@ export default function ContactPage() {
                                     {/* Phone */}
 
                                     <div>
-                                        <p className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+                                        <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                                             Phone
                                         </p>
 
@@ -527,7 +527,7 @@ export default function ContactPage() {
                                     {/* Location */}
 
                                     <div>
-                                        <p className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+                                        <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                                             Location
                                         </p>
 
@@ -548,11 +548,11 @@ export default function ContactPage() {
 
                             <div className="border-b border-white/[0.07] p-6 md:p-8">
                                 <div className="flex items-center justify-between">
-                                    <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                                         RESPONSE PROTOCOL
                                     </p>
 
-                                    <span className="font-mono text-[8px] text-white/10">
+                                    <span className="font-mono text-[11px] text-white/50">
                                         02
                                     </span>
                                 </div>
@@ -563,7 +563,7 @@ export default function ContactPage() {
                                             &lt; 24H
                                         </span>
 
-                                        <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/25">
+                                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                                             Typical response
                                         </span>
                                     </div>
@@ -574,7 +574,7 @@ export default function ContactPage() {
                                             whileInView={{ width: "78%" }}
                                             viewport={{ once: true }}
                                             transition={{
-                                                duration: 1.2,
+                                                duration: 0.5,
                                                 delay: 0.5,
                                                 ease: [0.16, 1, 0.3, 1],
                                             }}
@@ -590,11 +590,11 @@ export default function ContactPage() {
 
                             <div className="p-6 md:p-8">
                                 <div className="flex items-center justify-between">
-                                    <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                                         CONNECT
                                     </p>
 
-                                    <span className="font-mono text-[8px] text-white/10">
+                                    <span className="font-mono text-[11px] text-white/50">
                                         03
                                     </span>
                                 </div>
@@ -605,7 +605,7 @@ export default function ContactPage() {
                                             <a
                                                 key={social}
                                                 href="#"
-                                                className="group flex items-center justify-between border-b border-white/[0.06] pb-3 text-[9px] uppercase tracking-[0.12em] text-white/30 transition-colors hover:text-white"
+                                                className="group flex items-center justify-between border-b border-white/[0.06] pb-3 text-[11px] uppercase tracking-[0.12em] text-white/50 transition-colors hover:text-white"
                                             >
                                                 <span>{social}</span>
 
@@ -625,7 +625,7 @@ export default function ContactPage() {
                                 whileInView={{ x: "100%" }}
                                 viewport={{ once: true }}
                                 transition={{
-                                    duration: 1.8,
+                                    duration: 0.5,
                                     delay: 0.6,
                                     ease: "linear",
                                 }}
@@ -656,12 +656,12 @@ export default function ContactPage() {
                         <div className="flex items-center gap-3">
                             <span className="size-1 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,.7)]" />
 
-                            <span className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                                 COMMUNICATION CHANNEL ACTIVE
                             </span>
                         </div>
 
-                        <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/10">
+                        <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                             AXION / SUPPORT SYSTEM / 2026
                         </span>
                     </motion.div>

@@ -2,6 +2,7 @@
 
 import { m as motion, type Variants } from "framer-motion"
 import Image from "next/image"
+import AnimatedCounter from "./AnimatedCounter"
 import type { StaticImageData } from "next/image"
 
 interface StatDisplayProps {
@@ -31,7 +32,7 @@ const containerVariants: Variants = {
 
 const nodeVariants: Variants = {
   hidden: {
-    scale: 0,
+    scale: 0.6,
     opacity: 0,
   },
 
@@ -244,7 +245,7 @@ export default function StatDisplay({
           <div className="mt-1 flex items-baseline gap-1">
 
             <span className="text-2xl font-medium leading-none tracking-[-0.04em] text-white">
-              {value}
+              <AnimatedCounter from={0} to={Number(value)} duration={1.4} delay={0.5 + delay} />
             </span>
 
             <span className="text-[10px] uppercase tracking-[0.14em] text-zinc-400">

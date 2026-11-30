@@ -1,6 +1,7 @@
 "use client"
 
 import { Arimo } from "next/font/google"
+import { useDemoSubmit } from "@/components/ui/use-demo-submit"
 import Image from "next/image"
 import Link from "next/link"
 import { m as motion } from "framer-motion"
@@ -50,8 +51,9 @@ const fadeUp: Variants = {
 }
 
 export default function Login() {
+  const { onSubmit, notice, status } = useDemoSubmit("Demo only: no account system is connected.")
     return (
-        <main
+        <main id="main"
             className={`relative min-h-screen overflow-hidden bg-black text-white ${arimo.className}`}
         >
             {/* =========================================================
@@ -213,7 +215,7 @@ export default function Login() {
                             </div>
 
                             {/* form */}
-                            <form className="space-y-5">
+                            <form noValidate={false} onSubmit={onSubmit} className="space-y-5">
 
                                 <motion.div variants={fadeUp}>
                                     <label
@@ -226,7 +228,7 @@ export default function Login() {
                                     <div className="relative">
                                         <Mail className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                        <Input
+                                        <Input required
                                             id="email"
                                             type="text"
                                             placeholder="you@example.com"
@@ -256,7 +258,7 @@ export default function Login() {
                                     <div className="relative">
                                         <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 size-4 -translate-y-1/2 text-zinc-500" />
 
-                                        <Input
+                                        <Input required
                                             id="password"
                                             type="password"
                                             placeholder="Enter your password"
@@ -272,6 +274,7 @@ export default function Login() {
                                 >
                                     <Button
                                         type="submit"
+  disabled={status === "sending"}
                                         className="group h-12 w-full justify-between px-5"
                                     >
                                         <span>Enter AXION</span>
@@ -279,7 +282,8 @@ export default function Login() {
                                         <ArrowRight className="size-4 transition-transform duration-200 group-hover:translate-x-1" />
                                     </Button>
                                 </motion.div>
-                            </form>
+                            {notice}
+</form>
 
                             {/* divider */}
                             <div className="my-7 flex items-center gap-4">

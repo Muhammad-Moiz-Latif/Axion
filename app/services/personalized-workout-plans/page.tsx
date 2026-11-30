@@ -52,7 +52,7 @@ const reveal: Variants = {
         y: 0,
         filter: "blur(0px)",
         transition: {
-            duration: 0.75,
+            duration: 0.5,
             ease: [0.22, 1, 0.36, 1],
         },
     },
@@ -69,7 +69,7 @@ const cardReveal: Variants = {
         y: 0,
         scale: 1,
         transition: {
-            duration: 0.8,
+            duration: 0.5,
             ease: [0.22, 1, 0.36, 1],
         },
     },
@@ -160,7 +160,7 @@ export default function DashboardPage() {
     })
 
     return (
-        <main
+        <main id="main"
             className={`${arimo.className} relative min-h-screen overflow-hidden bg-[#050505] text-white`}
         >
             {/* ==================================================================
@@ -364,7 +364,7 @@ export default function DashboardPage() {
                                             initial={{ x: "-110%" }}
                                             whileHover={{ x: "220%" }}
                                             transition={{
-                                                duration: 0.9,
+                                                duration: 0.5,
                                                 ease: "easeInOut",
                                             }}
                                             className="pointer-events-none absolute left-0 top-0 h-px w-1/3 bg-red-600"
@@ -584,7 +584,7 @@ export default function DashboardPage() {
                                                     ? { opacity: 1 }
                                                     : { opacity: 0 }
                                             }
-                                            transition={{ duration: 1.2, delay: 0.4 }}
+                                            transition={{ duration: 0.5, delay: 0.4 }}
                                         />
 
                                         {/* line */}
@@ -620,7 +620,7 @@ export default function DashboardPage() {
                                             }
                                             transition={{
                                                 pathLength: {
-                                                    duration: 1.8,
+                                                    duration: 0.5,
                                                     ease: [0.22, 1, 0.36, 1],
                                                 },
                                                 opacity: {
@@ -749,7 +749,7 @@ export default function DashboardPage() {
                                                             : { height: 0 }
                                                     }
                                                     transition={{
-                                                        duration: 0.7,
+                                                        duration: 0.5,
                                                         delay: 0.3 + index * 0.07,
                                                         ease: [0.22, 1, 0.36, 1],
                                                     }}

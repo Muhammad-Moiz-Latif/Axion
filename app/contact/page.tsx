@@ -1,6 +1,7 @@
 "use client"
 
 import { Input } from "@/components/ui/input"
+import { useDemoSubmit } from "@/components/ui/use-demo-submit"
 import { Textarea } from "@/components/ui/textarea"
 import NavBar from "@/components/Nav"
 import JoinUs from "@/components/JoinUs"
@@ -29,7 +30,7 @@ const reveal: Variants = {
         y: 0,
         filter: "blur(0px)",
         transition: {
-            duration: 0.7,
+            duration: 0.5,
             ease: [0.16, 1, 0.3, 1],
         },
     },
@@ -68,6 +69,7 @@ const infoReveal: Variants = {
 }
 
 export default function ContactPage() {
+  const { onSubmit, notice, status } = useDemoSubmit("Message received. This is a demo, so nothing was sent.")
     const contactRef = useRef<HTMLElement | null>(null)
 
     const isInView = useInView(contactRef, {
@@ -76,7 +78,7 @@ export default function ContactPage() {
     })
 
     return (
-        <main className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
+        <main id="main" className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
             <NavBar />
 
             {/* =========================================================
@@ -262,7 +264,7 @@ export default function ContactPage() {
                                 </span>
                             </div>
 
-                            <form className="p-6 md:p-8">
+                            <form noValidate={false} onSubmit={onSubmit} className="p-6 md:p-8">
                                 <div className="grid gap-7 md:grid-cols-2">
                                     {/* Name */}
 
@@ -274,7 +276,7 @@ export default function ContactPage() {
                                             01 / Name
                                         </label>
 
-                                        <Input
+                                        <Input required
                                             id="name"
                                             type="text"
                                             placeholder="YOUR NAME"
@@ -310,7 +312,7 @@ export default function ContactPage() {
                                             02 / Email
                                         </label>
 
-                                        <Input
+                                        <Input required
                                             id="email"
                                             type="email"
                                             placeholder="YOUR EMAIL"
@@ -348,7 +350,7 @@ export default function ContactPage() {
                                         03 / Subject
                                     </label>
 
-                                    <Input
+                                    <Input required
                                         id="subject"
                                         type="text"
                                         placeholder="WHAT CAN WE HELP WITH?"
@@ -385,7 +387,7 @@ export default function ContactPage() {
                                         04 / Message
                                     </label>
 
-                                    <Textarea
+                                    <Textarea required
                                         id="message"
                                         placeholder="WRITE YOUR MESSAGE"
                                         rows={6}
@@ -428,6 +430,7 @@ export default function ContactPage() {
 
                                     <motion.button
                                         type="submit"
+  disabled={status === "sending"}
                                         whileTap={{ scale: 0.98 }}
                                         className="
                       group
@@ -469,7 +472,8 @@ export default function ContactPage() {
                                         </span>
                                     </motion.button>
                                 </motion.div>
-                            </form>
+                            {notice}
+</form>
                         </motion.div>
 
                         {/* =================================================
@@ -574,7 +578,7 @@ export default function ContactPage() {
                                             whileInView={{ width: "78%" }}
                                             viewport={{ once: true }}
                                             transition={{
-                                                duration: 1.2,
+                                                duration: 0.5,
                                                 delay: 0.5,
                                                 ease: [0.16, 1, 0.3, 1],
                                             }}
@@ -625,7 +629,7 @@ export default function ContactPage() {
                                 whileInView={{ x: "100%" }}
                                 viewport={{ once: true }}
                                 transition={{
-                                    duration: 1.8,
+                                    duration: 0.5,
                                     delay: 0.6,
                                     ease: "linear",
                                 }}

@@ -156,7 +156,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.7,
+      duration: 0.5,
       ease: [0.16, 1, 0.3, 1],
     },
   },
@@ -188,7 +188,7 @@ const sidebarVariants: Variants = {
     opacity: 1,
     x: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.5,
       ease: [0.16, 1, 0.3, 1],
     },
   },
@@ -203,7 +203,7 @@ export default function PrivacyPolicyPage() {
   })
 
   return (
-    <main className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
+    <main id="main" className={`${arimo.className} min-h-screen bg-[#030303] text-white`}>
       <NavBar />
 
       <motion.section
@@ -364,7 +364,7 @@ export default function PrivacyPolicyPage() {
                     whileInView={{ width: "100%" }}
                     viewport={{ once: true }}
                     transition={{
-                      duration: 1.1,
+                      duration: 0.5,
                       delay: 0.4,
                       ease: [0.16, 1, 0.3, 1],
                     }}
@@ -573,7 +573,7 @@ export default function PrivacyPolicyPage() {
                     whileInView={{ y: "200%" }}
                     viewport={{ once: true }}
                     transition={{
-                      duration: 1.8,
+                      duration: 0.5,
                       delay: 0.8,
                       ease: "linear",
                     }}

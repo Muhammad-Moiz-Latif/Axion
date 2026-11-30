@@ -33,7 +33,7 @@ const reveal: Variants = {
         opacity: 1,
         y: 0,
         transition: {
-            duration: 0.8,
+            duration: 0.5,
             ease: [0.16, 1, 0.3, 1],
         },
     },
@@ -120,7 +120,7 @@ export default function NutritionPlanningPage() {
     });
 
     return (
-        <main
+        <main id="main"
             className={`${arimo.className} relative min-h-screen overflow-hidden bg-black text-white`}
         >
             {/* =========================================================
@@ -225,14 +225,14 @@ export default function NutritionPlanningPage() {
                                 <motion.div
                                     initial={{ width: 0, opacity: 0 }}
                                     animate={{ width: 90, opacity: 1 }}
-                                    transition={{ duration: 0.9, delay: 0.2 }}
+                                    transition={{ duration: 0.5, delay: 0.2 }}
                                     className="mb-7 h-px bg-red-500"
                                 />
 
                                 <motion.p
                                     initial={{ opacity: 0, y: 12 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.7 }}
+                                    transition={{ duration: 0.5 }}
                                     className="mb-5 text-[12px] uppercase tracking-[0.38em] text-red-400"
                                 >
                                     FUEL / RECOVERY / PERFORMANCE
@@ -242,7 +242,7 @@ export default function NutritionPlanningPage() {
                                     initial={{ opacity: 0, y: 30 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{
-                                        duration: 1,
+                                        duration: 0.5,
                                         delay: 0.1,
                                         ease: [0.16, 1, 0.3, 1],
                                     }}
@@ -256,7 +256,7 @@ export default function NutritionPlanningPage() {
                                 <motion.div
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.8, delay: 0.35 }}
+                                    transition={{ duration: 0.5, delay: 0.35 }}
                                     className="mt-10 flex max-w-2xl items-start gap-5"
                                 >
                                     <div className="mt-1 h-10 w-px bg-red-500/70" />
@@ -275,7 +275,7 @@ export default function NutritionPlanningPage() {
                                 initial={{ opacity: 0, x: 30 }}
                                 animate={{ opacity: 1, x: 0 }}
                                 transition={{
-                                    duration: 0.9,
+                                    duration: 0.5,
                                     delay: 0.5,
                                     ease: [0.16, 1, 0.3, 1],
                                 }}
@@ -336,7 +336,7 @@ export default function NutritionPlanningPage() {
                                         <motion.div
                                             initial={{ width: 0 }}
                                             animate={{ width: "92%" }}
-                                            transition={{ duration: 1.4, delay: 1 }}
+                                            transition={{ duration: 0.5, delay: 1 }}
                                             className="h-full bg-red-500"
                                         />
                                     </div>
@@ -590,7 +590,7 @@ export default function NutritionPlanningPage() {
                                                     }}
                                                     viewport={{ once: true }}
                                                     transition={{
-                                                        duration: 1.2,
+                                                        duration: 0.5,
                                                         delay: 0.15,
                                                     }}
                                                     className="h-full bg-red-500/70"

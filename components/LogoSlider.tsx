@@ -42,7 +42,7 @@ const sectionVariants: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -72,7 +72,7 @@ const marqueeVariants: Variants = {
   visible: {
     opacity: 1,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       delay: 0.25,
     },
   },
@@ -111,7 +111,7 @@ export default function LogoSlider() {
             initial={{ scaleX: 0 }}
             animate={isInView ? { scaleX: 1 } : { scaleX: 0 }}
             transition={{
-              duration: 1.1,
+              duration: 0.5,
               ease: [0.22, 1, 0.36, 1],
             }}
             className="
@@ -237,7 +237,7 @@ export default function LogoSlider() {
             <span className="size-1.5 rounded-full bg-[#DC2626]" />
 
             <span className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
-              Live ecosystem
+              Demo ecosystem
             </span>
           </div>
         </div>

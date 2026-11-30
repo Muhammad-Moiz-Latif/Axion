@@ -168,3 +168,67 @@ html {
     @apply bg-background text-foreground;
   }
 }
+
+
+/* ============================================================
+   Interaction + accessibility foundations
+   ============================================================ */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem; /* clear the floating nav on anchor jumps */
+  scrollbar-color: #3f3f46 #000;
+}
+
+::selection {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* One focus treatment everywhere, keyboard only */
+:focus-visible {
+  outline: 2px solid #ef4444;
+  outline-offset: 3px;
+}
+
+/* Press feedback: quick, exponential ease-out, transform-only */
+button:not(:disabled),
+[role="button"] {
+  transition: scale 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+button:not(:disabled):active,
+[role="button"]:active {
+  scale: 0.97;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 100;
+  transform: translateY(-200%);
+  background: #dc2626;
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

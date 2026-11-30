@@ -33,7 +33,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.75,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -50,7 +50,7 @@ const cardVariants: Variants = {
     y: 0,
     scale: 1,
     transition: {
-      duration: 0.9,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -209,7 +209,7 @@ export default function Plan() {
               : { scaleX: 0, opacity: 0 }
           }
           transition={{
-            duration: 1,
+            duration: 0.5,
             delay: 0.25,
             ease: [0.22, 1, 0.36, 1],
           }}
@@ -599,7 +599,7 @@ export default function Plan() {
                 opacity: 1,
               }}
               transition={{
-                duration: 0.9,
+                duration: 0.5,
                 ease: "easeInOut",
               }}
               className="pointer-events-none absolute left-0 top-0 h-px w-1/2 bg-black/40"

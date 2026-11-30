@@ -51,7 +51,7 @@ const revealUp: Variants = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease,
     },
   },
@@ -66,7 +66,7 @@ const revealLeft: Variants = {
     opacity: 1,
     x: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease,
     },
   },
@@ -81,7 +81,7 @@ const revealRight: Variants = {
     opacity: 1,
     x: 0,
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease,
     },
   },
@@ -263,7 +263,7 @@ function TelemetryStat({
             viewport={{ once: true }}
             transition={{
               delay: 0.35 + index * 0.12,
-              duration: 0.7,
+              duration: 0.5,
             }}
             className="h-1.5 w-1.5 rounded-full bg-[#DC2626]"
           />
@@ -325,7 +325,7 @@ function TelemetryStat({
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{
-          duration: 1,
+          duration: 0.5,
           delay: 0.45 + index * 0.14,
           ease,
         }}
@@ -490,7 +490,7 @@ export default function WhyChooseUs() {
                   }
               }
               transition={{
-                duration: 1.5,
+                duration: 0.5,
                 ease,
               }}
               className="absolute inset-0"
@@ -540,7 +540,7 @@ export default function WhyChooseUs() {
                   }
               }
               transition={{
-                duration: 0.8,
+                duration: 0.5,
                 delay: 1,
                 ease,
               }}

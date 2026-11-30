@@ -38,7 +38,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.75,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -322,7 +322,7 @@ export default function JoinUs() {
               whileInView={{ x: "100%" }}
               viewport={{ once: true }}
               transition={{
-                duration: 1.8,
+                duration: 0.5,
                 delay: 0.8,
                 ease: "linear",
               }}

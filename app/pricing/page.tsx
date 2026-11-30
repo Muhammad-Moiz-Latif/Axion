@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function PricingPage() {
   return (
-    <main
+    <main id="main"
       className={`${arimo.className} relative min-h-screen overflow-hidden bg-[#050505] text-white`}
     >
       {/* ================================================================

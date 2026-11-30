@@ -109,7 +109,7 @@ const revealVariants: Variants = {
     y: 0,
     filter: "blur(0px)",
     transition: {
-      duration: 0.8,
+      duration: 0.5,
       ease: [0.22, 1, 0.36, 1],
     },
   },
@@ -440,7 +440,7 @@ export default function Testimonials() {
               : { scaleX: 0, opacity: 0 }
           }
           transition={{
-            duration: 1,
+            duration: 0.5,
             delay: 0.25,
             ease: [0.22, 1, 0.36, 1],
           }}
@@ -756,7 +756,7 @@ export default function Testimonials() {
                                   : "18%",
                               }}
                               transition={{
-                                duration: 0.8,
+                                duration: 0.5,
                                 ease: [
                                   0.22,
                                   1,
@@ -791,7 +791,7 @@ export default function Testimonials() {
                             opacity: 1,
                           }}
                           transition={{
-                            duration: 0.9,
+                            duration: 0.5,
                             ease: "easeInOut",
                           }}
                           className="pointer-events-none absolute left-0 top-0 h-px w-1/2 bg-gradient-to-r from-transparent via-red-500/70 to-transparent"
@@ -838,7 +838,7 @@ export default function Testimonials() {
               }
           }
           transition={{
-            duration: 0.7,
+            duration: 0.5,
             delay: 0.45,
             ease: [0.22, 1, 0.36, 1],
           }}
@@ -890,7 +890,7 @@ export default function Testimonials() {
               }
           }
           transition={{
-            duration: 0.8,
+            duration: 0.5,
             delay: 0.6,
             ease: [0.22, 1, 0.36, 1],
           }}

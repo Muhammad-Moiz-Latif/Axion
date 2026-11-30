@@ -167,8 +167,6 @@ export default function NutritionPlanningPage() {
             ========================================================= */}
 
             <section className="relative mt-20 min-h-[92vh] border-b border-white/[0.08]">
-                <div className="absolute left-6 top-8 h-14 w-14 border-l border-t border-white/20 md:left-10" />
-                <div className="absolute right-6 top-8 h-14 w-14 border-r border-t border-white/20 md:right-10" />
 
                 <div className="mx-auto flex min-h-[92vh] max-w-[1500px] flex-col px-6 pb-14 pt-28 md:px-10 lg:px-16">
                     <motion.div

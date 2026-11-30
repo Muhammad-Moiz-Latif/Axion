@@ -122,10 +122,6 @@ export default function ContactPage() {
 
                 {/* Architectural corners */}
 
-                <div className="pointer-events-none absolute left-5 top-28 h-10 w-10 border-l border-t border-white/[0.08] md:left-10" />
-
-                <div className="pointer-events-none absolute right-5 top-28 h-10 w-10 border-r border-t border-white/[0.08] md:right-10" />
-
                 <div className="pointer-events-none absolute bottom-8 left-5 h-10 w-10 border-b border-l border-white/[0.08] md:left-10" />
 
                 <div className="pointer-events-none absolute bottom-8 right-5 h-10 w-10 border-b border-r border-white/[0.08] md:right-10" />

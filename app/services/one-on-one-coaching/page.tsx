@@ -162,8 +162,6 @@ export default function CoachingPage() {
 
             <section className="relative min-h-[92vh] border-b border-white/[0.08] mt-20">
                 {/* architectural corners */}
-                <div className="absolute left-6 top-8 h-14 w-14 border-l border-t border-white/20 md:left-10" />
-                <div className="absolute right-6 top-8 h-14 w-14 border-r border-t border-white/20 md:right-10" />
 
                 <div className="absolute bottom-0 left-0 right-0 h-px bg-white/[0.08]" />
 

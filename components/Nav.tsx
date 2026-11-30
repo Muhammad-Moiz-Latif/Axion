@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-react"
 import { AnimatePresence, m as motion, type Variants } from "framer-motion"
-import { usePathname } from "next/navigation"
+import { usePathname, useRouter } from "next/navigation"
 
 import {
   DropdownMenu,
@@ -87,6 +87,7 @@ const navItemVariants: Variants = {
 
 export default function NavBar() {
   const pathname = usePathname()
+  const router = useRouter()
 
   const [mobileOpen, setMobileOpen] = useState(false)
   const [servicesOpen, setServicesOpen] = useState(false)
@@ -202,6 +203,11 @@ export default function NavBar() {
                       modal={false}
                     >
                       <DropdownMenuTrigger
+                        onPointerDown={(e) => e.preventDefault()}
+                        onClick={() => {
+                          setServicesOpen(false)
+                          router.push(link.href)
+                        }}
                         className="
                           relative
                           flex

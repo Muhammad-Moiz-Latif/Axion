@@ -1,6 +1,5 @@
 import Hero from "@/components/Hero"
 import LogoSlider from "@/components/LogoSlider"
-import ProofStrip from "@/components/ProofStrip"
 import ImageBreak from "@/components/ImageBreak"
 import Plan from "@/components/Plan"
 import Services from "@/components/Services"
@@ -13,8 +12,6 @@ export default function Home() {
       <Hero />
 
       <LogoSlider />
-
-      <ProofStrip />
 
       <Services />
 

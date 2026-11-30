@@ -115,8 +115,6 @@ const weeklyData = [42, 64, 51, 78, 68, 91, 84]
 function CornerMarks() {
     return (
         <>
-            <div className="pointer-events-none absolute left-4 top-4 h-8 w-8 border-l border-t border-white/[0.1]" />
-            <div className="pointer-events-none absolute right-4 top-4 h-8 w-8 border-r border-t border-white/[0.1]" />
             <div className="pointer-events-none absolute bottom-4 left-4 h-8 w-8 border-b border-l border-white/[0.1]" />
             <div className="pointer-events-none absolute bottom-4 right-4 h-8 w-8 border-b border-r border-white/[0.1]" />
         </>

@@ -1,7 +1,7 @@
 "use client"
 
 import Image from "next/image"
-import { motion, type Variants } from "framer-motion"
+import { m as motion, type Variants } from "framer-motion"
 import { Check } from "lucide-react" // Import icons
 import bg from '../assets/pexels-michal-packo-1012387829-28078293.jpg'
 import type { ServiceContentBlock } from "@/lib/service-data"

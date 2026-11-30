@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer" // Corrected import path
 import Services from "@/components/Services" // The existing Services component
 
 import { Arimo } from "next/font/google"
-import { motion, type Variants } from "framer-motion"
+import { m as motion, type Variants } from "framer-motion"
 import { useRef } from "react"
 import { useInView } from "framer-motion"
 

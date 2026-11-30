@@ -1,5 +1,4 @@
-"use client"
-
+import type { Metadata } from "next"
 import { Arimo } from "next/font/google"
 
 import Plan from "@/components/Plan"
@@ -13,6 +12,11 @@ const arimo = Arimo({
   weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
 })
+
+export const metadata: Metadata = {
+  title: "Pricing | AXION",
+  description: "Transparent AXION membership plans for data-driven training, nutrition and coaching.",
+}
 
 export default function PricingPage() {
   return (

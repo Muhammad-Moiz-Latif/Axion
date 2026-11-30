@@ -3,13 +3,14 @@
 import { Arimo } from "next/font/google"
 import Image from "next/image"
 import Link from "next/link"
-import { motion, type Variants } from "framer-motion"
-import { useEffect, useState } from "react"
-import LightRays from "./ui/LightRays"
+import { m as motion, type Variants } from "framer-motion"
+import { useEffect, useRef } from "react"
+import dynamic from "next/dynamic"
 import CalorieStat from "./ui/CalorieStat"
 import HeartRateStat from "./ui/HeartRateStat"
 import MuscleActivation from "./ui/Muscle"
 import BloodPressure from "./ui/BloodPressure"
+const LightRays = dynamic(() => import("./ui/LightRays"), { ssr: false })
 import bg from "../assets/muscles-wallpaper-5120x2880-photoaidcom-greyscale.jpg"
 
 const arimo = Arimo({
@@ -37,17 +38,38 @@ const fastReveal: Variants = {
 }
 
 export default function Hero() {
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })
-  const [isHovering, setIsHovering] = useState(false)
+  const imgRef = useRef<HTMLImageElement>(null)
+  const glowRef = useRef<HTMLDivElement>(null)
+  const hoverRef = useRef(false)
+  const posRef = useRef({ x: 0, y: 0 })
+  const rafRef = useRef(0)
 
+  // Mouse parallax is applied straight to the DOM (no React re-renders),
+  // batched into one write per animation frame.
   useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
-      const x = (e.clientX / window.innerWidth - 0.5) * 2
-      const y = (e.clientY / window.innerHeight - 0.5) * 2
-      setMousePosition({ x, y })
+    if (window.matchMedia("(pointer: coarse)").matches) return
+    const apply = () => {
+      rafRef.current = 0
+      const { x, y } = posRef.current
+      if (imgRef.current) {
+        imgRef.current.style.transform = `scale(${hoverRef.current ? 1.02 : 1}) translate(${x * 2}px, ${y * 2}px)`
+      }
+      if (glowRef.current) {
+        glowRef.current.style.background = `radial-gradient(circle at ${50 + x * 10}% ${30 + y * 5}%, rgba(220,38,38,0.035) 0%, transparent 60%)`
+      }
     }
-    window.addEventListener("mousemove", handleMouseMove)
-    return () => window.removeEventListener("mousemove", handleMouseMove)
+    const handleMouseMove = (e: MouseEvent) => {
+      posRef.current = {
+        x: (e.clientX / window.innerWidth - 0.5) * 2,
+        y: (e.clientY / window.innerHeight - 0.5) * 2,
+      }
+      if (!rafRef.current) rafRef.current = requestAnimationFrame(apply)
+    }
+    window.addEventListener("mousemove", handleMouseMove, { passive: true })
+    return () => {
+      window.removeEventListener("mousemove", handleMouseMove)
+      if (rafRef.current) cancelAnimationFrame(rafRef.current)
+    }
   }, [])
 
   return (
@@ -66,11 +88,12 @@ export default function Hero() {
           text-white
           ${arimo.className}
         `}
-        onMouseEnter={() => setIsHovering(true)}
-        onMouseLeave={() => setIsHovering(false)}
+        onMouseEnter={() => { hoverRef.current = true }}
+        onMouseLeave={() => { hoverRef.current = false }}
       >
         {/* IMAGE */}
         <Image
+          ref={imgRef}
           src={bg}
           alt="Athlete back under dramatic lighting"
           fill
@@ -81,9 +104,6 @@ export default function Hero() {
             object-cover object-center
             transition-transform duration-[8s] ease-out
           "
-          style={{
-            transform: `scale(${isHovering ? 1.02 : 1}) translate(${mousePosition.x * 2}px, ${mousePosition.y * 2}px)`,
-          }}
         />
 
         {/* CINEMATIC OVERLAYS - MORE TRANSPARENT */}
@@ -93,9 +113,10 @@ export default function Hero() {
 
         {/* Subtle mouse-follow light */}
         <div
+          ref={glowRef}
           className="pointer-events-none absolute inset-0 z-[2]"
           style={{
-            background: `radial-gradient(circle at ${50 + mousePosition.x * 10}% ${30 + mousePosition.y * 5}%, rgba(220,38,38,0.035) 0%, transparent 60%)`,
+            background: "radial-gradient(circle at 50% 30%, rgba(220,38,38,0.035) 0%, transparent 60%)",
           }}
         />
 

@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react"
 import { Arimo } from "next/font/google"
-import { motion, useInView, AnimatePresence, type Variants } from "framer-motion"
+import { m as motion, useInView, AnimatePresence, type Variants } from "framer-motion"
 import AnimatedCounter from "./ui/AnimatedCounter"
 import Link from "next/link"
 

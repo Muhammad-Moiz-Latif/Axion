@@ -39,6 +39,8 @@ interface LightRaysProps {
 
 
 const DEFAULT_COLOR = "#ffffff"
+// Soft gradients do not need retina resolution; 1x keeps the fragment shader cheap.
+const MAX_DPR = 1
 
 const hexToRgb = (hex: string): [number, number, number] => {
   const m = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex)
@@ -108,17 +110,29 @@ const LightRays: React.FC<LightRaysProps> = ({
   useEffect(() => {
     if (!containerRef.current) return
 
+    // Skip entirely on small screens and for users who prefer reduced motion.
+    const skip =
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      window.matchMedia("(max-width: 767px)").matches
+    if (skip) return
+
+    // Render only while on screen AND the tab is visible.
+    let intersecting = false
+    const update = () => setIsVisible(intersecting && !document.hidden)
+
     observerRef.current = new IntersectionObserver(
       (entries) => {
-        const entry = entries[0]
-        setIsVisible(entry.isIntersecting)
+        intersecting = entries[0].isIntersecting
+        update()
       },
       { threshold: 0.1 }, // Trigger when 10% of the component is visible
     )
 
     observerRef.current.observe(containerRef.current)
+    document.addEventListener("visibilitychange", update)
 
     return () => {
+      document.removeEventListener("visibilitychange", update)
       if (observerRef.current) {
         observerRef.current.disconnect()
         observerRef.current = null
@@ -151,7 +165,7 @@ const LightRays: React.FC<LightRaysProps> = ({
       if (!containerRef.current) return // Check again after timeout
 
       const renderer = new Renderer({
-        dpr: Math.min(window.devicePixelRatio, 2),
+        dpr: Math.min(window.devicePixelRatio, MAX_DPR),
         alpha: true,
       })
       rendererRef.current = renderer
@@ -297,7 +311,7 @@ const LightRays: React.FC<LightRaysProps> = ({
 
       const updatePlacement = () => {
         if (!containerRef.current || !renderer) return
-        renderer.dpr = Math.min(window.devicePixelRatio, 2)
+        renderer.dpr = Math.min(window.devicePixelRatio, MAX_DPR)
         const { clientWidth: wCSS, clientHeight: hCSS } = containerRef.current
         renderer.setSize(wCSS, hCSS)
         const dpr = renderer.dpr

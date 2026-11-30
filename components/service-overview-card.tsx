@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { motion, type Variants } from "framer-motion"
+import { m as motion, type Variants } from "framer-motion"
 import Image from "next/image"
 
 interface ServiceOverviewCardProps {

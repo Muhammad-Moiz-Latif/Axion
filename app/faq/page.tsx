@@ -12,7 +12,7 @@ import {
 import bg from "../../assets/brendan-stephens-0eFueVGCSqg-unsplash.jpg"
 import Image from "next/image"
 import { Arimo } from "next/font/google"
-import { motion, type Variants, useInView } from "framer-motion"
+import { m as motion, type Variants, useInView } from "framer-motion"
 import { useRef } from "react"
 
 const arimo = Arimo({

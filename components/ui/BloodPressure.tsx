@@ -1,5 +1,3 @@
-"use client"
-
 import bloodpressure from "../../assets/cardiogram.png"
 import StatDisplay from "./StatDisplay"
 

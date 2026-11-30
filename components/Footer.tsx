@@ -3,7 +3,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Arimo } from "next/font/google"
-import { motion, useInView, type Variants } from "framer-motion"
+import { m as motion, useInView, type Variants } from "framer-motion"
 import { useRef } from "react"
 
 import logo from "../assets/AXION.png"

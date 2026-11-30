@@ -1,6 +1,6 @@
 "use client"
 
-import { motion } from "framer-motion"
+import { m as motion } from "framer-motion"
 import calories from "../../assets/calories.png"
 import StatDisplay from "./StatDisplay"
 

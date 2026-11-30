@@ -3,7 +3,7 @@
 import type React from "react"
 import Image from "next/image"
 import { Arimo } from "next/font/google"
-import { motion, useInView, type Variants } from "framer-motion"
+import { m as motion, useInView, type Variants } from "framer-motion"
 import { useRef } from "react"
 
 import Nike from "../assets/nike.png"

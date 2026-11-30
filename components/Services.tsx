@@ -124,6 +124,7 @@ export default function Services() {
 
   return (
     <motion.section
+      id="services"
       ref={sectionRef}
       initial="hidden"
       animate={isInView ? "visible" : "hidden"}

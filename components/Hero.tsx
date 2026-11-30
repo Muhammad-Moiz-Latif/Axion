@@ -147,73 +147,11 @@ export default function Hero() {
           "
         />
 
-        {/* =========================================================
-            TOP HEADER - MINIMAL
-        ========================================================= */}
-        <header className="absolute left-0 right-0 top-0 z-40 px-6 pt-6 md:px-10 md:pt-7">
-          <div className="flex items-center justify-between">
-            {/* Brand */}
-            <motion.div
-              initial="hidden"
-              animate="visible"
-              variants={fastReveal}
-              className="flex items-center gap-3"
-            >
-              <div className="relative flex size-7 items-center justify-center">
-                <div className="absolute inset-0 border border-white/10 bg-white/[0.02]" />
-                <div className="size-1.5 rounded-full bg-red-500 shadow-[0_0_10px_rgba(239,68,68,.6)] animate-pulse" />
-              </div>
-              <div>
-                <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-white/80">
-                  Spartan
-                </p>
-                <p className="mt-0.5 text-[7px] uppercase tracking-[0.3em] text-zinc-500">
-                  Performance Lab
-                </p>
-              </div>
-            </motion.div>
-
-            {/* Minimal status */}
-            <motion.div
-              initial="hidden"
-              animate="visible"
-              variants={fastReveal}
-              transition={{ delay: 0.12 }}
-              className="flex items-center gap-3"
-            >
-              <span className="size-1 rounded-full bg-green-500 shadow-[0_0_6px_rgba(34,197,94,.5)] animate-pulse" />
-              <span className="text-[8px] uppercase tracking-[0.22em] text-zinc-500">
-                Online
-              </span>
-            </motion.div>
-          </div>
-
-          <motion.div
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: 1 }}
-            transition={{ duration: 0.9, delay: 0.18, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-5 h-px origin-left bg-gradient-to-r from-red-500/20 via-white/5 to-transparent"
-          />
-        </header>
 
         {/* =========================================================
             CENTER STATEMENT - TRANSPARENT & ELEGANT
         ========================================================= */}
         <div className="absolute left-1/2 top-[26%] z-30 w-full -translate-x-1/2 px-6 text-center md:top-[24%]">
-          <motion.div
-            initial="hidden"
-            animate="visible"
-            variants={reveal}
-            transition={{ delay: 0.22 }}
-            className="flex items-center justify-center gap-3"
-          >
-            <span className="h-px w-8 bg-red-500/30" />
-            <span className="text-[7px] font-medium uppercase tracking-[0.38em] text-zinc-400/60">
-              Human Performance
-            </span>
-            <span className="h-px w-8 bg-red-500/30" />
-          </motion.div>
-
           <motion.h1
             initial="hidden"
             animate="visible"
@@ -229,10 +167,10 @@ export default function Hero() {
             "
           >
             <div className="flex flex-col items-center">
-              <span className="block text-white/75 tracking-[-0.08em]">
+              <span className="block text-white/90 tracking-[-0.08em]">
                 Built.
               </span>
-              <span className="block text-zinc-500/50 -mt-4 md:-mt-6 lg:-mt-8 tracking-[-0.06em]">
+              <span className="block text-zinc-400/70 -mt-4 md:-mt-6 lg:-mt-8 tracking-[-0.06em]">
                 Not Born.
               </span>
             </div>
@@ -246,7 +184,7 @@ export default function Hero() {
             animate="visible"
             variants={reveal}
             transition={{ delay: 0.44 }}
-            className="mx-auto mt-7 flex max-w-[360px] items-center justify-center gap-4"
+            className="mx-auto mt-7 flex max-w-[420px] items-center justify-center gap-4"
           >
             {/* left signal */}
             <div className="hidden h-8 w-px bg-gradient-to-b from-transparent via-red-500/30 to-transparent sm:block" />
@@ -256,17 +194,17 @@ export default function Hero() {
               {/* statement */}
               <p
                 className="
-                  text-[9px]
+                  text-sm
                   font-light
-                  leading-[1.55]
-                  tracking-[0.10em]
-                  text-zinc-400/65
+                  leading-[1.6]
+                  tracking-[0.04em]
+                  text-zinc-200/85
                   [text-shadow:0_1px_12px_rgba(0,0,0,0.6)]
                 "
               >
                 The body is the project.
                 <br />
-                <span className="text-zinc-500/50">
+                <span className="text-zinc-400">
                   The work is the proof.
                 </span>
               </p>
@@ -286,9 +224,10 @@ export default function Hero() {
             <Link
               href="/pricing"
               className="
-              group relative flex h-9 items-center justify-center
-              overflow-hidden bg-red-600/80 backdrop-blur-sm px-6
-              text-[8px] font-semibold uppercase tracking-[0.2em]
+              group relative flex h-11 items-center justify-center
+              overflow-hidden bg-red-600 px-8
+              text-xs font-semibold uppercase tracking-[0.2em]
+              active:scale-[0.97]
               transition-all duration-300
               hover:bg-red-500 hover:scale-[1.03]
               shadow-lg shadow-red-500/10
@@ -300,36 +239,47 @@ export default function Hero() {
             </Link>
 
             <Link
-              href="#about"
+              href="#services"
               className="
-      group flex h-9 items-center gap-2
-      border border-white/15 bg-white/[0.02] backdrop-blur-sm px-6
-      text-[8px] uppercase tracking-[0.2em] text-zinc-400/60
+      group flex h-11 items-center gap-2
+      border border-white/20 bg-white/[0.03] px-7
+      text-xs uppercase tracking-[0.2em] text-zinc-200
+      active:scale-[0.97]
       transition-all duration-300
-      hover:border-white/25 hover:text-zinc-300 hover:bg-white/[0.05]
+      hover:border-white/25 hover:text-white hover:bg-white/[0.06]
     "
             >
               Discover
-              <span className="text-[13px] text-zinc-600/50 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-zinc-400">
+              <span className="text-sm text-zinc-400 transition-all duration-300 group-hover:translate-x-0.5 group-hover:text-zinc-400">
                 →
               </span>
             </Link>
           </motion.div>
+
+          {/* Phone: the anchored callouts do not fit, so show the same readings as a compact row */}
+          <dl className="mx-auto mt-8 grid max-w-[340px] grid-cols-4 gap-2 md:hidden">
+            {[["99", "SpO2"], ["118", "mmHg"], ["121", "bpm"], ["251", "kcal"]].map(([v, u]) => (
+              <div key={u} className="border-t border-red-500/50 pt-2 text-left">
+                <dd className="text-lg font-medium leading-none tracking-tight text-white">{v}</dd>
+                <dt className="mt-1 text-[11px] uppercase tracking-[0.14em] text-zinc-400">{u}</dt>
+              </div>
+            ))}
+          </dl>
         </div>
 
         {/* =========================================================
             BODY-ANCHORED STATS (UNCHANGED POSITIONS)
         ========================================================= */}
-        <div className="absolute left-[35%] top-[60%] z-20">
+        <div className="absolute left-[35%] top-[60%] z-20 hidden md:block">
           <CalorieStat delay={0.5} />
         </div>
-        <div className="absolute right-[35%] bottom-[45%] z-20">
+        <div className="absolute right-[35%] bottom-[45%] z-20 hidden md:block">
           <HeartRateStat />
         </div>
-        <div className="absolute top-[40%] left-[35%] z-20">
+        <div className="absolute top-[40%] left-[35%] z-20 hidden md:block">
           <MuscleActivation />
         </div>
-        <div className="absolute top-[45%] right-[32%] z-20">
+        <div className="absolute top-[45%] right-[32%] z-20 hidden md:block">
           <BloodPressure />
         </div>
 

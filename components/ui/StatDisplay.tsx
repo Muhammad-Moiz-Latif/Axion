@@ -226,14 +226,14 @@ export default function StatDisplay({
                 className="size-3.5 object-contain opacity-75"
               />
 
-              <span className="text-[7px] font-medium uppercase tracking-[0.22em] text-zinc-500">
+              <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-zinc-300">
                 {unit}
               </span>
 
             </div>
 
-            <span className="text-[6px] uppercase tracking-[0.2em] text-zinc-700">
-              LIVE
+            <span className="text-[9px] uppercase tracking-[0.18em] text-zinc-500">
+              Sample
             </span>
 
           </div>
@@ -243,11 +243,11 @@ export default function StatDisplay({
 
           <div className="mt-1 flex items-baseline gap-1">
 
-            <span className="text-[21px] font-medium leading-none tracking-[-0.04em] text-white">
+            <span className="text-2xl font-medium leading-none tracking-[-0.04em] text-white">
               {value}
             </span>
 
-            <span className="text-[7px] uppercase tracking-[0.18em] text-zinc-600">
+            <span className="text-[10px] uppercase tracking-[0.14em] text-zinc-400">
               measured
             </span>
 

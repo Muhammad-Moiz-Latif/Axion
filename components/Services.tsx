@@ -202,7 +202,7 @@ export default function Services() {
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-8 bg-[#DC2626]" />
 
-              <span className="text-[9px] font-medium tracking-[0.3em] text-zinc-500">
+              <span className="text-[11px] font-medium tracking-[0.3em] text-zinc-400">
                 AXION / PERFORMANCE SYSTEMS
               </span>
             </div>
@@ -222,7 +222,7 @@ export default function Services() {
               More than a workout.
               <br />
 
-              <span className="text-zinc-600">
+              <span className="text-zinc-500">
                 A system built around you.
               </span>
             </h2>
@@ -233,12 +233,12 @@ export default function Services() {
             <div className="mb-3 flex items-center gap-2">
               <Activity className="size-3 text-[#DC2626]" />
 
-              <span className="text-[9px] uppercase tracking-[0.25em] text-zinc-500">
+              <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                 Integrated approach
               </span>
             </div>
 
-            <p className="text-xs leading-5 text-zinc-600">
+            <p className="text-xs leading-5 text-zinc-500">
               Training, nutrition, coaching and consistency working as one
               performance system.
             </p>
@@ -261,11 +261,11 @@ export default function Services() {
             py-3
           "
         >
-          <span className="text-[8px] uppercase tracking-[0.3em] text-zinc-700">
+          <span className="text-[11px] uppercase tracking-[0.3em] text-zinc-400">
             Performance protocols
           </span>
 
-          <span className="text-[8px] tabular-nums tracking-[0.2em] text-zinc-700">
+          <span className="text-[11px] tabular-nums tracking-[0.2em] text-zinc-400">
             04 SYSTEMS / 01 OBJECTIVE
           </span>
         </motion.div>
@@ -339,13 +339,13 @@ export default function Services() {
             {/* top metadata */}
             <div className="relative flex items-start justify-between">
               <div className="flex items-center gap-3">
-                <span className="text-[10px] tabular-nums text-[#DC2626]">
+                <span className="text-[12px] tabular-nums text-[#DC2626]">
                   / {servicesData[0].number}
                 </span>
 
                 <span className="h-px w-8 bg-zinc-800" />
 
-                <span className="text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                   {servicesData[0].shortTitle}
                 </span>
               </div>
@@ -353,7 +353,7 @@ export default function Services() {
               <ArrowUpRight
                 className="
                   size-5
-                  text-zinc-700
+                  text-zinc-500
                   transition-all
                   duration-300
                   group-hover:-translate-y-1
@@ -448,7 +448,7 @@ export default function Services() {
               <div className="mb-4 flex items-center gap-2">
                 <span className="size-1.5 rounded-full bg-[#DC2626]" />
 
-                <span className="text-[8px] uppercase tracking-[0.25em] text-zinc-600">
+                <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                   {servicesData[0].metric}
                 </span>
               </div>
@@ -471,11 +471,11 @@ export default function Services() {
               </h3>
 
               <div className="mt-4 flex items-end justify-between gap-8">
-                <p className="max-w-md text-xs leading-5 text-zinc-600 transition-colors duration-300 group-hover:text-zinc-400">
+                <p className="max-w-md text-xs leading-5 text-zinc-500 transition-colors duration-300 group-hover:text-zinc-400">
                   {servicesData[0].description}
                 </p>
 
-                <div className="hidden shrink-0 items-center gap-2 text-[9px] uppercase tracking-[0.2em] text-zinc-700 transition-colors duration-300 group-hover:text-[#DC2626] sm:flex">
+                <div className="hidden shrink-0 items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-zinc-400 transition-colors duration-300 group-hover:text-[#DC2626] sm:flex">
                   Explore
                   <ChevronRight className="size-3" />
                 </div>
@@ -517,18 +517,18 @@ export default function Services() {
             sm:justify-between
           "
         >
-          <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-700">
+          <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
             Your body is the project.
           </p>
 
           <div className="flex items-center gap-3">
-            <span className="text-[9px] tabular-nums text-zinc-700">
+            <span className="text-[11px] tabular-nums text-zinc-400">
               AX / 04
             </span>
 
             <div className="h-px w-12 bg-zinc-800" />
 
-            <span className="text-[9px] uppercase tracking-[0.25em] text-zinc-500">
+            <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
               Start building
             </span>
 
@@ -601,14 +601,14 @@ function ServiceRow({
 
       {/* number + arrow */}
       <div className="flex items-center justify-between">
-        <span className="text-[9px] tabular-nums text-zinc-700 transition-colors duration-300 group-hover:text-[#DC2626]">
+        <span className="text-[11px] tabular-nums text-zinc-400 transition-colors duration-300 group-hover:text-[#DC2626]">
           / {service.number}
         </span>
 
         <ArrowUpRight
           className="
             size-4
-            text-zinc-700
+            text-zinc-500
             transition-all
             duration-300
             group-hover:-translate-y-1
@@ -654,7 +654,7 @@ function ServiceRow({
 
         <div className="min-w-0">
           <div className="mb-1 flex items-center gap-2">
-            <span className="text-[8px] uppercase tracking-[0.2em] text-zinc-700">
+            <span className="text-[11px] uppercase tracking-[0.2em] text-zinc-400">
               {service.metric}
             </span>
           </div>
@@ -681,9 +681,9 @@ function ServiceRow({
         className="
           mt-4
           max-w-lg
-          text-[10px]
+          text-[12px]
           leading-4
-          text-zinc-700
+          text-zinc-500
           transition-colors
           duration-300
           group-hover:text-zinc-500

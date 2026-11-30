@@ -140,12 +140,12 @@ export default function AboutHero() {
           <div className="flex items-center gap-3">
             <span className="size-1.5 bg-red-600 shadow-[0_0_10px_rgba(220,38,38,.7)]" />
 
-            <span className="font-mono text-[8px] uppercase tracking-[0.3em] text-red-500">
+            <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-red-500">
               AXION / ABOUT
             </span>
           </div>
 
-          <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-white/20 sm:block">
+          <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-white/50 sm:block">
             DOSSIER / 001
           </span>
         </motion.div>
@@ -163,7 +163,7 @@ export default function AboutHero() {
           >
             <span className="h-px w-10 bg-red-500" />
 
-            <span className="text-[8px] uppercase tracking-[0.38em] text-white/40">
+            <span className="text-[11px] uppercase tracking-[0.38em] text-white/55">
               The Origin
             </span>
           </motion.div>
@@ -202,7 +202,7 @@ export default function AboutHero() {
             <div className="hidden h-12 w-px bg-white/10 sm:block" />
 
             <div className="max-w-[190px]">
-              <p className="font-mono text-[8px] uppercase leading-[1.8] tracking-[0.22em] text-white/25">
+              <p className="font-mono text-[11px] uppercase leading-[1.8] tracking-[0.22em] text-white/50">
                 Measurement.
                 <br />
                 Adaptation.
@@ -235,15 +235,15 @@ export default function AboutHero() {
           <div className="h-px w-12 bg-white/10" />
 
           <div className="text-right">
-            <p className="font-mono text-[7px] uppercase tracking-[0.3em] text-white/20">
+            <p className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/50">
               Subject
             </p>
 
-            <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.2em] text-white/45">
+            <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
               AXION / 001
             </p>
 
-            <p className="mt-1 font-mono text-[7px] uppercase tracking-[0.2em] text-red-500">
+            <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-red-500">
               ACTIVE
             </p>
           </div>
@@ -257,13 +257,13 @@ export default function AboutHero() {
       <div className="absolute bottom-0 left-0 right-0 z-30 border-t border-white/[0.08] bg-black/40 backdrop-blur-md">
         <div className="flex h-[58px] items-center justify-between px-6 md:px-10">
           <div className="flex items-center gap-5">
-            <span className="font-mono text-[7px] uppercase tracking-[0.28em] text-white/25">
+            <span className="font-mono text-[11px] uppercase tracking-[0.28em] text-white/50">
               AXION / ORIGIN
             </span>
 
             <span className="hidden h-3 w-px bg-white/10 sm:block" />
 
-            <span className="hidden font-mono text-[7px] uppercase tracking-[0.25em] text-white/15 sm:block">
+            <span className="hidden font-mono text-[11px] uppercase tracking-[0.25em] text-white/50 sm:block">
               PERFORMANCE SYSTEM
             </span>
           </div>
@@ -271,7 +271,7 @@ export default function AboutHero() {
           <div className="flex items-center gap-3">
             <span className="size-1 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,.7)]" />
 
-            <span className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/25">
+            <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
               SYSTEM ACTIVE
             </span>
           </div>

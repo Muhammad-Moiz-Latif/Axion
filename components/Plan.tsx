@@ -144,11 +144,11 @@ export default function Plan() {
             <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-red-600 shadow-[0_0_12px_rgba(220,38,38,.8)]" />
 
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-red-500">
+              <p className="text-[12px] font-semibold uppercase tracking-[0.28em] text-red-500">
                 AXION / ACCESS PROTOCOL
               </p>
 
-              <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-white/30">
+              <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-white/50">
                 Membership Division
               </p>
             </div>
@@ -159,7 +159,7 @@ export default function Plan() {
             variants={revealVariants}
             className="max-w-4xl"
           >
-            <p className="mb-5 text-[10px] uppercase tracking-[0.3em] text-white/30">
+            <p className="mb-5 text-[12px] uppercase tracking-[0.3em] text-white/50">
               Choose your level of commitment.
             </p>
 
@@ -183,14 +183,14 @@ export default function Plan() {
             variants={revealVariants}
             className="flex flex-col justify-end lg:items-end"
           >
-            <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-white/20">
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-white/50">
               MEMBERSHIP STATUS
             </p>
 
             <div className="mt-3 flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-red-500 shadow-[0_0_10px_rgba(220,38,38,.8)]" />
 
-              <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/60">
+              <span className="font-mono text-[12px] uppercase tracking-[0.18em] text-white/60">
                 OPEN FOR ACCESS
               </span>
             </div>
@@ -233,11 +233,11 @@ export default function Plan() {
             <div className="flex items-center justify-between border-b border-white/[0.07] px-6 py-4 md:px-8">
               <div className="flex items-center gap-3">
                 <span className="h-1.5 w-1.5 bg-white/70" />
-                <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-white/40">
+                <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-white/55">
                   CORE ACCESS
                 </span>
               </div>
-              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/20">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 PLAN / 001
               </span>
             </div>
@@ -249,7 +249,7 @@ export default function Plan() {
               </span>
 
               <div className="relative">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-red-500">
+                <p className="text-[12px] uppercase tracking-[0.22em] text-red-500">
                   FULL AXION ACCESS
                 </p>
                 <h3 className="mt-3 text-2xl font-medium tracking-[-0.03em] text-white">
@@ -326,7 +326,7 @@ export default function Plan() {
                         y: -5,
                       }}
                       transition={{ duration: 0.25 }}
-                      className="font-mono text-[9px] uppercase tracking-[0.18em] text-white/30"
+                      className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50"
                     >
                       {currentBilledText}
                     </motion.span>
@@ -344,7 +344,7 @@ export default function Plan() {
                     onClick={() =>
                       setSelectedPeriod("quarterly")
                     }
-                    className={`relative px-5 py-2.5 text-[10px] uppercase tracking-[0.12em] transition-colors ${selectedPeriod === "quarterly"
+                    className={`relative px-5 py-2.5 text-[12px] uppercase tracking-[0.12em] transition-colors ${selectedPeriod === "quarterly"
                       ? "text-white"
                       : "text-white/30 hover:text-white/60"
                       }`}
@@ -369,7 +369,7 @@ export default function Plan() {
                     onClick={() =>
                       setSelectedPeriod("annually")
                     }
-                    className={`relative px-5 py-2.5 text-[10px] uppercase tracking-[0.12em] transition-colors ${selectedPeriod === "annually"
+                    className={`relative px-5 py-2.5 text-[12px] uppercase tracking-[0.12em] transition-colors ${selectedPeriod === "annually"
                       ? "text-white"
                       : "text-white/30 hover:text-white/60"
                       }`}
@@ -408,7 +408,7 @@ export default function Plan() {
                     transition={{
                       duration: 0.3,
                     }}
-                    className="mt-4 font-mono text-[9px] uppercase tracking-[0.2em] text-red-500"
+                    className="mt-4 font-mono text-[11px] uppercase tracking-[0.2em] text-red-500"
                   >
                     {currentSavingText}
                   </motion.p>
@@ -474,11 +474,11 @@ export default function Plan() {
             <div className="flex items-center justify-between border-b border-black/15 px-6 py-4 md:px-8">
               <div className="flex items-center gap-3">
                 <span className="h-1.5 w-1.5 bg-black" />
-                <span className="font-mono text-[9px] uppercase tracking-[0.22em]">
+                <span className="font-mono text-[11px] uppercase tracking-[0.22em]">
                   LIFETIME ACCESS
                 </span>
               </div>
-              <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-black/45">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-black/45">
                 PLAN / 002
               </span>
             </div>
@@ -490,7 +490,7 @@ export default function Plan() {
               </span>
 
               <div className="relative">
-                <p className="text-[10px] uppercase tracking-[0.22em] text-black/60">
+                <p className="text-[12px] uppercase tracking-[0.22em] text-black/60">
                   PERMANENT ACCESS
                 </p>
                 <h3 className="mt-3 text-2xl font-medium tracking-[-0.03em]">
@@ -515,7 +515,7 @@ export default function Plan() {
 
                 <div className="mt-6 flex items-center gap-4">
                   <div className="h-px flex-1 bg-black/20" />
-                  <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-black/50">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-black/50">
                     LIFETIME PLAN
                   </span>
                   <div className="h-px flex-1 bg-black/20" />
@@ -526,11 +526,11 @@ export default function Plan() {
               <div className="relative mt-12">
                 <div className="flex w-fit items-center gap-2 border border-black/20 bg-black/10 px-3 py-2">
                   <span className="h-1.5 w-1.5 bg-black" />
-                  <span className="text-[9px] uppercase tracking-[0.15em]">
+                  <span className="text-[11px] uppercase tracking-[0.15em]">
                     Limited availability
                   </span>
                 </div>
-                <p className="mt-4 font-mono text-[9px] uppercase tracking-[0.18em] text-black/50">
+                <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.18em] text-black/50">
                   NEXT PRICE TIER: €750
                 </p>
               </div>
@@ -616,28 +616,28 @@ export default function Plan() {
           className="mt-8 grid gap-5 border-t border-white/[0.07] pt-5 sm:grid-cols-3"
         >
           <div>
-            <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               ACCESS
             </p>
-            <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/45">
+            <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
               Full ecosystem
             </p>
           </div>
 
           <div>
-            <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               COMMITMENT
             </p>
-            <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/45">
+            <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
               Built for consistency
             </p>
           </div>
 
           <div className="sm:text-right">
-            <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
               AXION / 2026
             </p>
-            <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/45">
+            <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
               Train with intention
             </p>
           </div>

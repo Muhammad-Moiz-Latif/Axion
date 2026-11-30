@@ -102,7 +102,7 @@ export default function HeroMetric({
                         className="text-[#DC2626]"
                     />
 
-                    <span className="text-[7px] font-medium tracking-[0.22em] text-zinc-500">
+                    <span className="text-[11px] font-medium tracking-[0.22em] text-zinc-400">
                         {label}
                     </span>
                 </div>
@@ -121,7 +121,7 @@ export default function HeroMetric({
                         {value}
                     </span>
 
-                    <span className="text-[8px] tracking-wider text-zinc-500">
+                    <span className="text-[11px] tracking-wider text-zinc-400">
                         {unit}
                     </span>
                 </div>

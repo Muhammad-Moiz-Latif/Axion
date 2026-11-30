@@ -269,7 +269,7 @@ export default function NavBar() {
                           <div className="flex items-center gap-2">
                             <span className="size-[5px] rounded-full bg-[#DC2626]" />
 
-                            <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-zinc-500">
+                            <span className="text-[12px] font-medium uppercase tracking-[0.18em] text-zinc-400">
                               Training Systems
                             </span>
                           </div>
@@ -306,10 +306,10 @@ export default function NavBar() {
 
                                 <span
                                   className="
-                                    text-[9px]
+                                    text-[11px]
                                     font-medium
                                     tabular-nums
-                                    text-zinc-600
+                                    text-zinc-500
                                     transition-colors
                                     group-hover:text-[#DC2626]
                                   "
@@ -333,8 +333,8 @@ export default function NavBar() {
                                   <div
                                     className="
                                       mt-0.5
-                                      text-[10px]
-                                      text-zinc-600
+                                      text-[12px]
+                                      text-zinc-500
                                       transition-colors
                                       group-hover:text-zinc-500
                                     "
@@ -347,7 +347,7 @@ export default function NavBar() {
                               <ArrowUpRight
                                 className="
                                   size-3
-                                  text-zinc-700
+                                  text-zinc-500
                                   opacity-0
                                   -translate-x-1
                                   translate-y-1
@@ -375,7 +375,7 @@ export default function NavBar() {
                             rounded-[3px]
                             px-3
                             py-2.5
-                            text-[10px]
+                            text-[12px]
                             uppercase
                             tracking-[0.12em]
                             text-zinc-500
@@ -742,7 +742,7 @@ export default function NavBar() {
                               block
                               py-2.5
                               text-[11px]
-                              text-zinc-600
+                              text-zinc-500
                               transition-colors
                               hover:text-white
                             "

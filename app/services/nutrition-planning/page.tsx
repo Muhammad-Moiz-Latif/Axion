@@ -178,28 +178,28 @@ export default function NutritionPlanningPage() {
                         className="grid grid-cols-2 gap-8 border-b border-white/[0.08] pb-5 md:grid-cols-4"
                     >
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 AXION / NUTRITION
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-zinc-300/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.2em] text-zinc-300/70">
                                 Metabolic Intelligence Division
                             </p>
                         </motion.div>
 
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 MODULE
                             </p>
-                            <p className="mt-2 font-mono text-[10px] text-zinc-300/70">
+                            <p className="mt-2 font-mono text-[12px] text-zinc-300/70">
                                 02 / 04
                             </p>
                         </motion.div>
 
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.28em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.28em] text-zinc-400">
                                 PROTOCOL
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.2em] text-zinc-300/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.2em] text-zinc-300/70">
                                 Precision Fuel
                             </p>
                         </motion.div>
@@ -209,7 +209,7 @@ export default function NutritionPlanningPage() {
                             className="flex items-center gap-2 md:justify-end"
                         >
                             <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-red-500" />
-                            <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-red-400">
+                            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-red-400">
                                 Metabolic system / active
                             </span>
                         </motion.div>
@@ -233,7 +233,7 @@ export default function NutritionPlanningPage() {
                                     initial={{ opacity: 0, y: 12 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{ duration: 0.7 }}
-                                    className="mb-5 text-[10px] uppercase tracking-[0.38em] text-red-400"
+                                    className="mb-5 text-[12px] uppercase tracking-[0.38em] text-red-400"
                                 >
                                     FUEL / RECOVERY / PERFORMANCE
                                 </motion.p>
@@ -250,7 +250,7 @@ export default function NutritionPlanningPage() {
                                 >
                                     Feed the
                                     <br />
-                                    <span className="text-zinc-600/80">performance.</span>
+                                    <span className="text-zinc-500">performance.</span>
                                 </motion.h1>
 
                                 <motion.div
@@ -285,11 +285,11 @@ export default function NutritionPlanningPage() {
                                 <div className="absolute bottom-0 right-0 h-8 w-8 border-b border-r border-white/20" />
 
                                 <div className="mb-7 flex items-center justify-between border-b border-white/[0.08] pb-4">
-                                    <span className="font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                    <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                         FUEL PROFILE
                                     </span>
 
-                                    <span className="flex items-center gap-2 font-mono text-[9px] text-red-400">
+                                    <span className="flex items-center gap-2 font-mono text-[11px] text-red-400">
                                         <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
                                         CALIBRATED
                                     </span>
@@ -306,7 +306,7 @@ export default function NutritionPlanningPage() {
                                             key={label}
                                             className="flex items-end justify-between"
                                         >
-                                            <span className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                                            <span className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 {label}
                                             </span>
 
@@ -314,7 +314,7 @@ export default function NutritionPlanningPage() {
                                                 <span className="font-mono text-sm text-zinc-200/90">
                                                     {value}
                                                 </span>
-                                                <span className="ml-2 font-mono text-[8px] text-zinc-600">
+                                                <span className="ml-2 font-mono text-[11px] text-zinc-400">
                                                     {unit}
                                                 </span>
                                             </div>
@@ -324,10 +324,10 @@ export default function NutritionPlanningPage() {
 
                                 <div className="mt-8 border-t border-white/[0.08] pt-4">
                                     <div className="flex justify-between">
-                                        <span className="font-mono text-[8px] uppercase tracking-[0.25em] text-zinc-600">
+                                        <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                             DAILY READINESS
                                         </span>
-                                        <span className="font-mono text-[9px] text-red-400">
+                                        <span className="font-mono text-[11px] text-red-400">
                                             92%
                                         </span>
                                     </div>
@@ -347,28 +347,28 @@ export default function NutritionPlanningPage() {
 
                     <div className="grid border-t border-white/[0.08] pt-5 md:grid-cols-3">
                         <div>
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 INPUT
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/70">
                                 Objective / body / training load
                             </p>
                         </div>
 
                         <div className="mt-5 md:mt-0">
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 ENGINE
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/70">
                                 Nutrition science + adaptation
                             </p>
                         </div>
 
                         <div className="mt-5 md:mt-0 md:text-right">
-                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 OUTPUT
                             </p>
-                            <p className="mt-2 text-[10px] uppercase tracking-[0.18em] text-zinc-400/70">
+                            <p className="mt-2 text-[12px] uppercase tracking-[0.18em] text-zinc-400/70">
                                 Energy / recovery / performance
                             </p>
                         </div>
@@ -386,7 +386,7 @@ export default function NutritionPlanningPage() {
                         <div>
                             <div className="flex items-center gap-3">
                                 <span className="h-px w-8 bg-red-500" />
-                                <span className="text-[9px] uppercase tracking-[0.3em] text-zinc-500">
+                                <span className="text-[11px] uppercase tracking-[0.3em] text-zinc-400">
                                     THE FUEL PRINCIPLE
                                 </span>
                             </div>
@@ -394,7 +394,7 @@ export default function NutritionPlanningPage() {
                             <h2 className="mt-8 max-w-md text-4xl font-semibold leading-[0.95] tracking-[-0.04em] md:text-6xl">
                                 You cannot
                                 <br />
-                                <span className="text-zinc-600/80">
+                                <span className="text-zinc-500">
                                     out-train poor fuel.
                                 </span>
                             </h2>
@@ -412,7 +412,7 @@ export default function NutritionPlanningPage() {
                                 your actual training and your actual life.
                             </p>
 
-                            <div className="mt-10 flex items-center gap-3 font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80">
+                            <div className="mt-10 flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                 <ScanLine className="h-3 w-3 text-red-500" />
                                 Nutritional intelligence layer active
                             </div>
@@ -440,7 +440,7 @@ export default function NutritionPlanningPage() {
                             className="mb-14 flex items-end justify-between border-b border-white/[0.08] pb-6"
                         >
                             <div>
-                                <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                                <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                     AXION / FUEL PROTOCOL
                                 </p>
 
@@ -449,7 +449,7 @@ export default function NutritionPlanningPage() {
                                 </h2>
                             </div>
 
-                            <span className="hidden font-mono text-[9px] uppercase tracking-[0.25em] text-zinc-600/80 md:block">
+                            <span className="hidden font-mono text-[11px] uppercase tracking-[0.25em] text-zinc-400 md:block">
                                 03 VARIABLES / 01 SYSTEM
                             </span>
                         </motion.div>
@@ -484,7 +484,7 @@ export default function NutritionPlanningPage() {
                                                     <Icon className="h-4 w-4 text-zinc-400/70 transition-colors group-hover:text-red-400" />
                                                 </div>
 
-                                                <p className="mt-10 text-[9px] uppercase tracking-[0.28em] text-red-400">
+                                                <p className="mt-10 text-[11px] uppercase tracking-[0.28em] text-red-400">
                                                     {signal.label}
                                                 </p>
 
@@ -520,7 +520,7 @@ export default function NutritionPlanningPage() {
                         animate={labInView ? "visible" : "hidden"}
                     >
                         <motion.div variants={reveal}>
-                            <p className="text-[9px] uppercase tracking-[0.3em] text-red-400">
+                            <p className="text-[11px] uppercase tracking-[0.3em] text-red-400">
                                 AXION / METABOLIC LAB
                             </p>
 
@@ -528,7 +528,7 @@ export default function NutritionPlanningPage() {
                                 <h2 className="max-w-3xl text-4xl font-semibold leading-[0.95] tracking-[-0.045em] md:text-7xl">
                                     Fuel is a
                                     <br />
-                                    <span className="text-zinc-600/80">
+                                    <span className="text-zinc-500">
                                         performance variable.
                                     </span>
                                 </h2>
@@ -552,14 +552,14 @@ export default function NutritionPlanningPage() {
                                         key={item.number}
                                         className="group relative min-h-[270px] bg-[#050505] p-6"
                                     >
-                                        <div className="absolute right-5 top-5 font-mono text-[9px] text-zinc-700">
+                                        <div className="absolute right-5 top-5 font-mono text-[11px] text-zinc-400">
                                             {item.number}
                                         </div>
 
-                                        <Icon className="h-4 w-4 text-zinc-600 transition-colors group-hover:text-red-400" />
+                                        <Icon className="h-4 w-4 text-zinc-500 transition-colors group-hover:text-red-400" />
 
                                         <div className="mt-16">
-                                            <p className="text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                                            <p className="text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                                 {item.label}
                                             </p>
 
@@ -568,7 +568,7 @@ export default function NutritionPlanningPage() {
                                                     {item.value}
                                                 </span>
 
-                                                <span className="font-mono text-[9px] text-red-400">
+                                                <span className="font-mono text-[11px] text-red-400">
                                                     {item.unit}
                                                 </span>
                                             </div>
@@ -607,8 +607,8 @@ export default function NutritionPlanningPage() {
                             className="mt-8 grid gap-6 md:grid-cols-3"
                         >
                             <div className="border border-white/[0.08] p-6">
-                                <Gauge className="h-4 w-4 text-zinc-600" />
-                                <p className="mt-6 text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                                <Gauge className="h-4 w-4 text-zinc-500" />
+                                <p className="mt-6 text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                     TRAINING DEMAND
                                 </p>
                                 <p className="mt-2 text-sm text-zinc-300">
@@ -618,7 +618,7 @@ export default function NutritionPlanningPage() {
 
                             <div className="border border-white/[0.08] p-6">
                                 <ArrowUp className="h-4 w-4 text-red-500" />
-                                <p className="mt-6 text-[9px] uppercase tracking-[0.25em] text-zinc-600">
+                                <p className="mt-6 text-[11px] uppercase tracking-[0.25em] text-zinc-400">
                                     FUEL RESPONSE
                                 </p>
                                 <p className="mt-2 text-sm text-zinc-300">
@@ -628,7 +628,7 @@ export default function NutritionPlanningPage() {
 
                             <div className="border border-red-500/20 bg-red-500/[0.025] p-6">
                                 <Zap className="h-4 w-4 text-red-400" />
-                                <p className="mt-6 text-[9px] uppercase tracking-[0.25em] text-red-400">
+                                <p className="mt-6 text-[11px] uppercase tracking-[0.25em] text-red-400">
                                     SYSTEM INSIGHT
                                 </p>
                                 <p className="mt-2 text-sm leading-6 text-zinc-300">
@@ -650,14 +650,14 @@ export default function NutritionPlanningPage() {
                 </div>
 
                 <div className="relative mx-auto max-w-[1500px] px-6 py-36 text-center md:px-10 lg:px-16">
-                    <p className="text-[9px] uppercase tracking-[0.4em] text-red-400">
+                    <p className="text-[11px] uppercase tracking-[0.4em] text-red-400">
                         AXION / NUTRITION DIVISION
                     </p>
 
                     <h2 className="mx-auto mt-8 max-w-5xl text-[clamp(3rem,7vw,7.5rem)] font-semibold leading-[0.88] tracking-[-0.065em]">
                         Build the fuel.
                         <br />
-                        <span className="text-zinc-600/80">
+                        <span className="text-zinc-500">
                             Build the output.
                         </span>
                     </h2>

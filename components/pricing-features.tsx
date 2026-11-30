@@ -160,7 +160,7 @@ function FeatureStatus({
     return (
       <div className="flex items-center justify-center gap-2">
         <span className="h-1.5 w-1.5 bg-black" />
-        <span className="font-mono text-[9px] uppercase tracking-[0.16em]">
+        <span className="font-mono text-[11px] uppercase tracking-[0.16em]">
           Unlimited
         </span>
       </div>
@@ -171,7 +171,7 @@ function FeatureStatus({
     return (
       <div className="flex items-center justify-center gap-2">
         <span className="h-1.5 w-1.5 bg-red-500" />
-        <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-red-500">
+        <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-red-500">
           Limited
         </span>
       </div>
@@ -270,11 +270,11 @@ export default function PricingFeatures() {
               <span className="mt-1.5 h-1.5 w-1.5 bg-red-600 shadow-[0_0_12px_rgba(220,38,38,.8)]" />
 
               <div>
-                <p className="text-[9px] font-semibold uppercase tracking-[0.28em] text-red-500">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-red-500">
                   AXION / SPECIFICATION
                 </p>
 
-                <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.18em] text-white/20">
+                <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                   System Capabilities
                 </p>
               </div>
@@ -282,7 +282,7 @@ export default function PricingFeatures() {
 
             {/* Heading */}
             <motion.div variants={headerVariants}>
-              <p className="mb-5 text-[9px] uppercase tracking-[0.3em] text-white/25">
+              <p className="mb-5 text-[11px] uppercase tracking-[0.3em] text-white/50">
                 ACCESS MATRIX / 001
               </p>
 
@@ -306,7 +306,7 @@ export default function PricingFeatures() {
               variants={headerVariants}
               className="flex flex-col justify-end lg:items-end"
             >
-              <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 TOTAL SYSTEMS
               </p>
 
@@ -314,7 +314,7 @@ export default function PricingFeatures() {
                 12
               </p>
 
-              <p className="mt-2 font-mono text-[8px] uppercase tracking-[0.18em] text-white/20">
+              <p className="mt-2 font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                 VERIFIED CAPABILITIES
               </p>
             </motion.div>
@@ -345,7 +345,7 @@ export default function PricingFeatures() {
             className="mt-10 grid gap-3 lg:grid-cols-[1.5fr_0.75fr_0.75fr]"
           >
             <div className="hidden lg:block">
-              <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 SYSTEM COMPONENT
               </p>
             </div>
@@ -355,12 +355,12 @@ export default function PricingFeatures() {
               <div className="flex items-center justify-between border-b border-white/[0.07] px-5 py-3">
                 <div className="flex items-center gap-2">
                   <span className="h-1.5 w-1.5 bg-white/60" />
-                  <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/45">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/55">
                     Annual / Quarterly
                   </span>
                 </div>
 
-                <span className="font-mono text-[8px] text-white/15">
+                <span className="font-mono text-[11px] text-white/50">
                   001
                 </span>
               </div>
@@ -377,12 +377,12 @@ export default function PricingFeatures() {
               <div className="flex items-center justify-between border-b border-black/15 px-5 py-3">
                 <div className="flex items-center gap-2">
                   <span className="h-1.5 w-1.5 bg-black" />
-                  <span className="font-mono text-[8px] uppercase tracking-[0.2em]">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.2em]">
                     Lifetime
                   </span>
                 </div>
 
-                <span className="font-mono text-[8px] text-black/40">
+                <span className="font-mono text-[11px] text-black/40">
                   002
                 </span>
               </div>
@@ -420,7 +420,7 @@ export default function PricingFeatures() {
                 {/* Feature information */}
                 <div className="relative min-w-0 px-4 py-5 sm:px-6 lg:px-8 lg:py-6">
                   <div className="flex items-start gap-4">
-                    <span className="hidden pt-0.5 font-mono text-[8px] tracking-[0.15em] text-white/15 sm:block">
+                    <span className="hidden pt-0.5 font-mono text-[11px] tracking-[0.15em] text-white/50 sm:block">
                       {feature.id}
                     </span>
 
@@ -429,7 +429,7 @@ export default function PricingFeatures() {
                         {feature.name}
                       </p>
 
-                      <p className="mt-1.5 max-w-lg text-[10px] leading-5 text-white/20 transition-colors duration-300 group-hover:text-white/35">
+                      <p className="mt-1.5 max-w-lg text-[12px] leading-5 text-white/50 transition-colors duration-300 group-hover:text-white/35">
                         {feature.description}
                       </p>
                     </div>
@@ -461,32 +461,32 @@ export default function PricingFeatures() {
             className="mt-6 grid gap-5 border-t border-white/[0.07] pt-5 sm:grid-cols-3"
           >
             <div>
-              <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 CAPABILITY
               </p>
 
-              <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/40">
+              <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
                 12 systems verified
               </p>
             </div>
 
             <div>
-              <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 DIFFERENCE
               </p>
 
-              <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-white/40">
+              <p className="mt-1 text-[12px] uppercase tracking-[0.12em] text-white/55">
                 Permanent access unlocks all
               </p>
             </div>
 
             <div className="sm:text-right">
-              <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/20">
+              <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 AXION / PROTOCOL
               </p>
 
               <div className="mt-1 inline-flex items-center gap-2">
-                <span className="text-[10px] uppercase tracking-[0.12em] text-white/40">
+                <span className="text-[12px] uppercase tracking-[0.12em] text-white/55">
                   Inspect full system
                 </span>
 

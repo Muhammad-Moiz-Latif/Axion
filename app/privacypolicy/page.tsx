@@ -277,12 +277,12 @@ export default function PrivacyPolicyPage() {
             <div className="flex items-center gap-3">
               <span className="h-1.5 w-1.5 bg-red-600 shadow-[0_0_10px_rgba(220,38,38,.7)]" />
 
-              <span className="font-mono text-[8px] uppercase tracking-[0.3em] text-red-500">
+              <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-red-500">
                 AXION / PRIVACY PROTOCOL
               </span>
             </div>
 
-            <span className="hidden font-mono text-[8px] uppercase tracking-[0.22em] text-white/20 sm:block">
+            <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-white/50 sm:block">
               LEGAL DOCUMENT / 001
             </span>
           </motion.div>
@@ -299,7 +299,7 @@ export default function PrivacyPolicyPage() {
               >
                 <span className="h-px w-10 bg-red-500" />
 
-                <span className="font-mono text-[8px] uppercase tracking-[0.32em] text-white/30">
+                <span className="font-mono text-[11px] uppercase tracking-[0.32em] text-white/50">
                   Completely Transparent
                 </span>
               </motion.div>
@@ -339,17 +339,17 @@ export default function PrivacyPolicyPage() {
             >
               <div className="w-[230px] border-l border-white/[0.08] pl-6">
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/20">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                     Document
                   </span>
 
-                  <span className="font-mono text-[8px] text-red-500">
+                  <span className="font-mono text-[11px] text-red-500">
                     001
                   </span>
                 </div>
 
                 <div className="mt-7">
-                  <p className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/20">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                     Status
                   </p>
 
@@ -373,11 +373,11 @@ export default function PrivacyPolicyPage() {
                 </div>
 
                 <div className="mt-4 flex items-center justify-between">
-                  <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/15">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                     Last Updated
                   </span>
 
-                  <span className="font-mono text-[7px] uppercase tracking-[0.18em] text-white/30">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/50">
                     AUG / 2025
                   </span>
                 </div>
@@ -396,18 +396,18 @@ export default function PrivacyPolicyPage() {
 
               <div className="flex items-center justify-between border-b border-white/[0.07] px-5 py-5 md:px-8">
                 <div className="flex items-center gap-4">
-                  <span className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     POLICY / 001
                   </span>
 
                   <span className="h-px w-8 bg-white/10" />
 
-                  <span className="hidden font-mono text-[8px] uppercase tracking-[0.2em] text-white/20 sm:block">
+                  <span className="hidden font-mono text-[11px] uppercase tracking-[0.2em] text-white/50 sm:block">
                     Data Protection
                   </span>
                 </div>
 
-                <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/10">
+                <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                   05 SECTIONS
                 </span>
               </div>
@@ -426,7 +426,7 @@ export default function PrivacyPolicyPage() {
 
                       {/* Number */}
                       <div>
-                        <span className="font-mono text-[10px] tracking-[0.2em] text-red-500/70">
+                        <span className="font-mono text-[12px] tracking-[0.2em] text-red-500/70">
                           {section.number}
                         </span>
 
@@ -467,7 +467,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* Contents */}
                 <div className="border-b border-white/[0.07] p-7">
-                  <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     DOCUMENT INDEX
                   </p>
 
@@ -477,13 +477,13 @@ export default function PrivacyPolicyPage() {
                         key={section.number}
                         className="flex items-center gap-3"
                       >
-                        <span className="font-mono text-[7px] text-white/15">
+                        <span className="font-mono text-[11px] text-white/50">
                           {section.number}
                         </span>
 
                         <span className="h-px w-3 bg-white/[0.08]" />
 
-                        <span className="truncate text-[8px] uppercase tracking-[0.1em] text-white/20">
+                        <span className="truncate text-[11px] uppercase tracking-[0.1em] text-white/50">
                           {section.title}
                         </span>
                       </div>
@@ -493,7 +493,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* Privacy principle */}
                 <div className="border-b border-white/[0.07] p-7">
-                  <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     AXION PRINCIPLE
                   </p>
 
@@ -513,7 +513,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* Contact */}
                 <div className="p-7">
-                  <p className="font-mono text-[8px] uppercase tracking-[0.25em] text-red-500">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.25em] text-red-500">
                     QUESTIONS
                   </p>
 
@@ -532,7 +532,7 @@ export default function PrivacyPolicyPage() {
                       border-b
                       border-white/10
                       pb-2
-                      text-[9px]
+                      text-[11px]
                       uppercase
                       tracking-[0.15em]
                       text-white/50
@@ -580,7 +580,7 @@ export default function PrivacyPolicyPage() {
                     className="absolute left-0 h-px w-full bg-gradient-to-r from-transparent via-red-500/70 to-transparent"
                   />
 
-                  <span className="absolute bottom-3 left-3 font-mono text-[6px] uppercase tracking-[0.2em] text-white/15">
+                  <span className="absolute bottom-3 left-3 font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                     AXION / SECURE DATA NODE
                   </span>
                 </div>
@@ -599,19 +599,19 @@ export default function PrivacyPolicyPage() {
             <div className="flex items-center gap-3">
               <span className="h-1 w-1 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,.7)]" />
 
-              <span className="font-mono text-[7px] uppercase tracking-[0.25em] text-white/20">
+              <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-white/50">
                 PRIVACY SYSTEM ACTIVE
               </span>
             </div>
 
             <div className="flex items-center gap-5">
-              <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-white/10">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-white/50">
                 DATA PROTECTION / ENABLED
               </span>
 
               <span className="hidden h-px w-8 bg-white/10 sm:block" />
 
-              <span className="font-mono text-[7px] uppercase tracking-[0.2em] text-red-500/50">
+              <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-red-500/50">
                 AXION / 2026
               </span>
             </div>

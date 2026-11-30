@@ -10,7 +10,7 @@ import {
   Menu,
   X,
 } from "lucide-react"
-import { AnimatePresence, motion, type Variants } from "framer-motion"
+import { AnimatePresence, m as motion, type Variants } from "framer-motion"
 import { usePathname } from "next/navigation"
 
 import {

@@ -3,7 +3,7 @@
 import { Arimo } from "next/font/google"
 import Image from "next/image"
 import Link from "next/link"
-import { motion, type Variants } from "framer-motion"
+import { m as motion, type Variants } from "framer-motion"
 import { useEffect, useRef } from "react"
 import dynamic from "next/dynamic"
 import CalorieStat from "./ui/CalorieStat"

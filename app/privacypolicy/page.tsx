@@ -5,7 +5,7 @@ import JoinUs from "@/components/JoinUs"
 import { Footer } from "@/components/Footer"
 
 import { Arimo } from "next/font/google"
-import { motion, type Variants, useInView } from "framer-motion"
+import { m as motion, type Variants, useInView } from "framer-motion"
 import { useRef } from "react"
 import Link from "next/link"
 import Image from "next/image"

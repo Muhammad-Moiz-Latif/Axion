@@ -4,7 +4,7 @@ import { useRef } from "react"
 import Image from "next/image"
 import { Arimo } from "next/font/google"
 import {
-  motion,
+  m as motion,
   useInView,
   type Variants,
 } from "framer-motion"

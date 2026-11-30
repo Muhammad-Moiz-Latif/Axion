@@ -1,7 +1,7 @@
 "use client"
 
 import { Arimo } from "next/font/google"
-import { motion, type Variants, useInView } from "framer-motion"
+import { m as motion, type Variants, useInView } from "framer-motion"
 import { Check, Minus, ArrowUpRight } from "lucide-react"
 import { useRef } from "react"
 

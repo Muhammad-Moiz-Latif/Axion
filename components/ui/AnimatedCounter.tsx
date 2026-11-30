@@ -2,7 +2,7 @@
 
 import {
   animate,
-  motion,
+  m as motion,
   useInView,
   useMotionValue,
   useMotionValueEvent,

@@ -1,5 +1,3 @@
-"use client"
-
 import heartrate from "../../assets/heart-rate.png"
 import StatDisplay from "./StatDisplay"
 

@@ -2,7 +2,7 @@
 
 import { Arimo } from "next/font/google"
 import {
-    motion,
+    m as motion,
     type Variants,
     useInView,
 } from "framer-motion"
